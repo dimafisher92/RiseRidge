@@ -17,7 +17,7 @@ This guide gives you 12 questions to ask, what a good answer sounds like, the re
 
 Agencies are good at selling. You will compare them more fairly if you walk in with three things already settled.
 
-**1. The business goal.** "More traffic" is not a goal. Write down the result that matters: more booked calls, more online orders, more first-time customers, more quote requests from a specific city. Every question below gets easier when the agency has to answer against that goal.
+**1. The business goal.** "More traffic" is not a goal. Write down the result that matters: more booked calls, more online orders, more first-time customers, more quote requests from a specific city. Startups can use the revenue metrics in our [SEO for startups](/blog/seo-for-startups/) guide as a starting point. Every question below gets easier when the agency has to answer against that goal.
 
 **2. Your budget range.** SEO pricing varies a lot. In [Ahrefs' poll of 439 SEO providers](https://ahrefs.com/blog/seo-pricing/), agencies charged $3,209 per month on average, against roughly $1,349 for freelancers. Our guide to [how much SEO costs](/blog/how-much-does-seo-cost/) explains the pricing models in detail. Knowing your range keeps you from wasting calls on agencies built for a different budget.
 

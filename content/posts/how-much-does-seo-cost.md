@@ -73,7 +73,7 @@ The Ahrefs poll splits some figures by market, which helps you sanity-check a qu
 | Small business | 42% of providers charge $250 to $1,000 per month |
 | All providers | 31.2% charge $2,001 or more per month |
 
-A plumber serving one city competes for a short list of local terms and needs a strong Google Business Profile. An online store competes on thousands of product and category pages and needs technical work at scale. The second job is bigger, so it costs more. If you run a Shopify store, our [Shopify SEO checklist](/blog/shopify-seo-checklist/) shows how many separate areas need attention.
+A plumber serving one city competes for a short list of local terms and needs a strong Google Business Profile. An online store competes on thousands of product and category pages and needs technical work at scale. The second job is bigger, so it costs more. If you run a Shopify store, our [Shopify SEO checklist](/blog/shopify-seo-checklist/) shows how many separate areas need attention. If you are an early-stage company deciding where a small budget should go first, see our guide to [SEO for startups](/blog/seo-for-startups/).
 
 ## What Costs Do People Forget to Budget For?
 
