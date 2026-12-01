@@ -7,6 +7,7 @@ import { CTASection } from '@/components/CTASection';
 import { JsonLd } from '@/components/JsonLd';
 import { Markdown } from '@/components/Markdown';
 import { RelatedPosts } from '@/components/RelatedPosts';
+import { InlineCTA } from '@/components/InlineCTA';
 
 interface Props {
   params: { slug: string };
@@ -134,7 +135,7 @@ export default function BlogPostPage({ params }: Props) {
           <div className="mx-auto max-w-3xl px-6">
             <div className="border-t border-border pt-12">
               {post.body ? (
-                <Markdown content={post.body} />
+                <PostBody body={post.body} variant={post.category === 'AI & Search' ? 'ai' : 'seo'} />
               ) : (
                 <p className="text-muted">No content yet.</p>
               )}
@@ -165,6 +166,31 @@ export default function BlogPostPage({ params }: Props) {
         secondaryLabel="Read More Posts"
         secondaryHref="/blog"
       />
+    </>
+  );
+}
+
+// Splits the post before its third H2 and puts a call to action there, so
+// readers see an offer mid-article, not only at the very end.
+function PostBody({ body, variant }: { body: string; variant: 'ai' | 'seo' }) {
+  const h2: number[] = [];
+  const re = /^## /gm;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(body)) !== null) h2.push(m.index);
+  if (h2.length < 3) {
+    return (
+      <>
+        <Markdown content={body} />
+        <InlineCTA variant={variant} />
+      </>
+    );
+  }
+  const cut = h2[2];
+  return (
+    <>
+      <Markdown content={body.slice(0, cut)} />
+      <InlineCTA variant={variant} />
+      <Markdown content={body.slice(cut)} />
     </>
   );
 }
