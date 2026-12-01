@@ -3,6 +3,10 @@
 Do Step 0 from `SKILL.md` first.
 
 ## 1. Review
+- Check progress against the goals in `docs/seo-strategy.md` (non-brand
+  clicks, leads, top-10 non-brand queries, non-brand AI mentions). If a goal is
+  off track for 2 months in a row, propose a change to the strategy as a Needs
+  Human "Decision" row. Don't edit the strategy file yourself.
 - Read the last 30 days of **UX Signals (Clarity)**. For each cluster, give
   sessions, avg active time and scroll depth on its posts, and the AI-referral
   trend. A cluster with traffic but weak engagement needs refreshes before it
@@ -29,8 +33,10 @@ Sections:
 - Cluster coverage map: table, plus the thin clusters to fill.
 - AI visibility: the share of prompts where we're mentioned, by engine, and the
   sources that beat us.
-- Next month: about 12 new topics and 8 refresh candidates (also added to
-  Content Calendar and Backlog as Idea/Backlog).
+- Next month: about 8 new topics that pass the keyword gate (with volume,
+  difficulty and lead intent), plus the push list (High/Medium-intent queries at
+  positions 4–30). Add them to the Content Calendar and Backlog as
+  Idea/Backlog.
 - Template proposals: new page types (service, case-study, industry, location
   pages) with a rationale. Add each one as an SEO Backlog row, Type
   "Template", Auto-eligible ☐. Optionally open a draft PR for human review.

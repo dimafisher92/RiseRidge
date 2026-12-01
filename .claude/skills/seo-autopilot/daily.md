@@ -57,10 +57,17 @@ node scripts/seo/clarity.mjs report --days <3 on Monday, else 1> --out /tmp/clar
 
 ## 2. Pick today's work
 
-Use the New York date:
-- **Mon / Wed / Fri** → take the first Content Calendar row with Type "New",
-  Status "Planned" and the earliest Slot date ≤ today, then follow `article.md`.
-  If there is none, fall back to Tue/Thu behaviour.
+Use the New York date and the weekly mix in `docs/seo-strategy.md`:
+- **Mon / Fri** → take the first Content Calendar row with Type "New",
+  Status "Planned" and the earliest Slot date ≤ today, then follow `article.md`
+  (its keyword gate may drop the row). If there is none, do a **push** (below).
+- **Wed** → **push**: take the top SEO Backlog row titled "Push: …" (Type "On-page") with Status
+  "Next" (else the first item of the strategy's push queue that is not done)
+  and follow `refresh.md` in push mode: rewrite the title, H1 and first
+  paragraph around the exact query, add the missing section or FAQ and proof
+  from `facts.md`, and add 3+ internal links to the page (one from the matching
+  service page). Before and after, note the page's GSC queries, position and
+  CTR in the PR body.
 - **A blocked article never costs the day.** If `article.md` stops before a PR
   for a reason outside the article itself (a source host is unreachable, a
   statistic cannot be verified, a tool or credential is missing):
@@ -73,7 +80,8 @@ Use the New York date:
      there is none, fall back to Tue/Thu behaviour.
   Still one PR per day. Never publish the blocked article without its sources.
 - **Tue / Thu** → take the top SEO Backlog row with Auto-eligible ✓ and Status
-  "Next" or "Backlog". Order by Priority (P0 first), then Status "Next" before
+  "Next" or "Backlog". On Tuesday prefer conversion and technical rows
+  (CTAs, lead tracking, schema, speed); on Thursday prefer push or refresh rows. Order by Priority (P0 first), then Status "Next" before
   "Backlog", then Effort (S first). Follow `refresh.md`.
 
 One unit of work per day. A whole article, or one backlog task, is one PR.

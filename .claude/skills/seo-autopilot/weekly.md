@@ -71,12 +71,24 @@ Add one row per (prompt, engine) from the SearchAtlas LLM Visibility data, with
 Week = this Monday. If SearchAtlas has no LLM data, skip this step and add a
 Needs Human row. Never estimate results yourself.
 
+## 2b. Leads and non-brand clicks (lead the report with these)
+- **Non-brand clicks:** from the GSC report, total clicks minus clicks on
+  queries containing "riseridge" or "rise ridge". Say that anonymized queries
+  are counted as non-brand, so this is an upper bound.
+- **Leads:** from the **UX Signals (Clarity)** rows and the Clarity dashboard
+  data available to the Daily Run, count the sessions with the custom events
+  `lead_seo_checker`, `audit_popup_open` and `inline_cta_click`, by the
+  `landing_page` tag. If the event counts aren't available through the API,
+  say so and add a Needs Human row asking the owner for the week's form
+  submissions and booked calls.
+
 ## 3. Weekly Report
 Create a Weekly Reports row titled "Week of <Monday>" and fill the numeric
 properties from data that exists, leaving the rest empty. The page body has
 these sections:
 1. **Headline:** 3 bullets, the most important movements.
-2. **KPIs table:** this week vs last week vs 4 weeks ago (clicks, impressions,
+2. **KPIs table:** this week vs last week vs 4 weeks ago (non-brand clicks,
+   leads by landing page, clicks, impressions,
    avg position, top-10 keywords, AI mention rate, AI-referral sessions
    (Clarity), avg active time on blog posts (Clarity), posts
    published/refreshed). Clarity history starts 2026-10-16. Weeks before that
@@ -93,16 +105,28 @@ these sections:
 8. **Needs human:** open items, oldest first.
 
 ## 4. Plan the week
-- Make sure the next 7 days have 3 "New" Content Calendar rows (Mon/Wed/Fri),
-  each with Status "Planned". Adjust or add rows by this priority:
-  1. a striking-distance query that has no dedicated page;
-  2. a prompt where competitors get cited and we have no matching page;
-  3. a cluster gap (see `monthly.md` clusters);
-  4. the pre-planned calendar.
+Follow `docs/seo-strategy.md` (goals, keyword gate, weekly mix, priority queue).
+- Make sure the next 7 days have 2 "New" Content Calendar rows (Mon/Fri), each
+  with Status "Planned" and a Target keyword that passes the keyword gate. Run
+  `se_lookup_keyword` while planning, and put volume, CPC, difficulty and lead
+  intent in Notes. Choose rows by this priority:
+  1. a High-intent query where we rank 11–30 and have no dedicated page;
+  2. a winnable (difficulty ≤ 30) High-intent query with a matching case study;
+  3. a prompt where competitors get cited and we have no matching page;
+  4. the strategy's priority queue, then the pre-planned calendar.
+  Never plan a Low-intent topic (practitioners, agency owners, tools) or a
+  difficulty > 45 head term.
+- Mark 1 SEO Backlog row titled "Push: <query> → <page>" (Type "On-page",
+  Auto-eligible ✓) as "Next" for Wednesday: the
+  High/Medium-intent query with the most impressions at positions 4–30 whose
+  page has not been pushed in the last 4 weeks. Create the row if missing, with
+  the query, position, impressions and the page in Details.
 
   Every new row needs a unique Target keyword, Cluster, Intent, Slug and Notes
   (links to include, the angle, the proof point).
-- Mark 2 SEO Backlog rows as "Next" for Tue/Thu. Prefer: pages losing clicks
+- Mark 2 SEO Backlog rows as "Next" for Tue/Thu: a conversion or technical row
+  for Tuesday, then a push or refresh row for Thursday. Otherwise prefer: pages
+  losing clicks
   (refresh), Clarity intent-mismatch pages (refresh: put the direct answer
   first and match the ranking query's intent), low CTR with high impressions
   (rewrite title/excerpt), then the existing P0/P1 items.

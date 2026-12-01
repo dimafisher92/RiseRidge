@@ -3,6 +3,7 @@
 import { createContext, useContext, useState, useCallback, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X } from 'lucide-react';
+import { trackEvent } from '@/lib/track';
 
 const BOOKING_URL =
   'https://crm.iultelesalesmastery.com/widget/booking/h9zSv2nhRFUiNJZkzvrW';
@@ -24,7 +25,10 @@ export function useAuditPopup() {
 export function AuditPopupProvider({ children }: { children: React.ReactNode }) {
   const [isOpen, setIsOpen] = useState(false);
 
-  const open = useCallback(() => setIsOpen(true), []);
+  const open = useCallback(() => {
+    trackEvent('audit_popup_open');
+    setIsOpen(true);
+  }, []);
   const close = useCallback(() => setIsOpen(false), []);
 
   // Lock body scroll when open

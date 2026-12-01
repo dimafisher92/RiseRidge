@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { Lock, Loader2 } from 'lucide-react';
+import { trackEvent } from '@/lib/track';
 
 interface LeadGateProps {
   url: string;
@@ -49,6 +50,7 @@ export function LeadGate({ url, score, onUnlock }: LeadGateProps) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ name, email, phone, url, score, ...meta }),
       });
+      trackEvent('lead_seo_checker');
     } catch {
       // best-effort; ignore network errors and unlock anyway
     } finally {

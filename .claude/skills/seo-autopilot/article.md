@@ -7,6 +7,18 @@ Notes). Set its Status to "Writing" at the start.
 - `grep -ril "keyword: <target>" content/posts` plus the Calendar: if another
   page already targets this keyword or a near-duplicate, stop. Set the row
   Status to "Dropped" with a note, and pick the next Planned row.
+- **Keyword gate** (`docs/seo-strategy.md`). Run
+  `node scripts/seo/searchatlas.mjs call se_lookup_keyword '{"keyword":"<target>"}'`
+  (repeat once after ~60 s if difficulty is still pending) and record volume,
+  CPC, difficulty and intent in the row's Notes.
+  - Lead intent Low: set the row to "Dropped" with the reason.
+  - Difficulty > 45: set the row to "Dropped" with the reason.
+  - Difficulty 31–45 without a top-30 ranking for the topic or a matching
+    `facts.md` case study: set the row to "Dropped" with the reason.
+
+  Then take the next Planned row. If no row passes, do a push instead (see
+  `daily.md`). If SearchAtlas is unreachable, note "gate skipped: <reason>"
+  and continue only with High-intent rows.
 - Read `content/facts.md`, 2–3 related existing posts, and the pages you will
   link to.
 
