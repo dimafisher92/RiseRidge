@@ -26,7 +26,9 @@ Procedures (read the one your run needs, not all of them):
 ## Notion workspace "RiseRidge SEO HQ"
 
 Use the Notion connector. Fetch a data source before writing to it, and use the
-exact property names from its schema.
+exact property names from its schema. Read rows with `notion-query-data-sources`
+in `rows` mode (structured `filter` and `sort`), not SQL mode: SQL needs a
+Notion Business plan and fails on this workspace (seen 2026-12-01).
 
 | Name | ID |
 |---|---|
