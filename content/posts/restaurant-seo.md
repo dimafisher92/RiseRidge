@@ -161,7 +161,7 @@ You can test whether AI assistants already mention you with our guide on [how to
 
 Two hospitality clients show what steady local SEO work can do. A catering service company saw +76% local map visibility, +37% visits from Maps and site health from 61 to 92 in 90 days. A beachfront resort grew organic visitors 14.9x and search impressions 8.8x in 90 days, with site health from 50 to 94. You can read more on our [case studies](/case-studies/) page.
 
-Every market is different, so treat these numbers as examples, not a forecast.
+Every market is different, so treat these numbers as examples, not a forecast. If you are comparing agencies for this work, our guide to [choosing an SEO agency](/blog/how-to-choose-an-seo-agency/) lists the questions to ask before you sign.
 
 ## Weekly Restaurant SEO Checklist
 

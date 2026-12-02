@@ -148,7 +148,7 @@ Run a full audit at least twice a year and after any redesign, migration, platfo
 - Core Web Vitals moving from "good" to "needs improvement"
 - Structured data errors in Search Console
 
-Automated monitoring is worth having for this, because a single bad deployment can undo months of work. You can run a free first pass with our [SEO checker](/seo-checker/).
+Automated monitoring is worth having for this, because a single bad deployment can undo months of work. If an agency will run these audits for you, ask for a sample audit before you sign; our guide to [choosing an SEO agency](/blog/how-to-choose-an-seo-agency/) lists the other questions to ask. You can run a free first pass with our [SEO checker](/seo-checker/).
 
 ## FAQ
 

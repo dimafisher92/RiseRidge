@@ -95,7 +95,7 @@ There is no Search Console report for AI answers, so measurement is manual or to
 - **Trend.** Re-run monthly and compare. Answers vary between runs, so look for patterns over several runs rather than single results.
 - **Referral traffic.** Check analytics for visits from AI domains, and treat it as a partial signal because many AI answers send no click.
 
-For a broader view of the whole topic, see our [guide to AI search visibility](/blog/ai-search-visibility-guide/). To see where your site stands on the technical side first, run the free [SEO checker](/seo-checker/).
+If you hire an agency for GEO, ask it to show you this tracking for its own brand first; our guide to [choosing an SEO agency](/blog/how-to-choose-an-seo-agency/) covers the other questions to ask. For a broader view of the whole topic, see our [guide to AI search visibility](/blog/ai-search-visibility-guide/). To see where your site stands on the technical side first, run the free [SEO checker](/seo-checker/).
 
 ## Common GEO Mistakes
 
