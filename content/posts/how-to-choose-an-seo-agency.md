@@ -1,17 +1,20 @@
 ---
-title: "How to Choose an SEO Agency: 12 Questions to Ask"
-excerpt: "How to choose an SEO agency: 12 questions to ask before you sign, the answers to listen for, red flags to avoid, and a scorecard to compare your shortlist."
+title: "Choosing an SEO Agency: 12 Questions to Ask"
+excerpt: "Choosing an SEO agency for your business: 12 questions to ask before you sign, the answers to listen for, red flags to avoid and a scorecard for your shortlist."
 date: 2026-11-16T11:00:00.000Z
+updated: 2026-12-02
 category: SEO Strategy
-keyword: how to choose an seo agency
+keyword: choosing an seo agency
 author:
   name: RiseRidge Team
 coverImage: /uploads/howtochooseanseoagencyhero.svg
 ---
 
-To choose an SEO agency, decide what business result you need first, then shortlist three agencies and put the same questions to each one: who does the work, what gets delivered every month, how success is measured, and what the contract lets you do if it isn't working. Pick the agency whose answers are specific, written down and tied to revenue or leads, not the one with the boldest promise.
+Choosing an SEO agency comes down to one rule: decide what business result you need first, then shortlist three agencies and put the same questions to each one: who does the work, what gets delivered every month, how success is measured, and what the contract lets you do if it isn't working. Pick the agency whose answers are specific, written down and tied to revenue or leads, not the one with the boldest promise.
 
 This guide gives you 12 questions to ask, what a good answer sounds like, the red flags that should end the conversation, and a scorecard for comparing your shortlist side by side.
+
+**Who this guide is for:** business owners and marketing leads who are hiring an outside SEO agency or SEO company. If you run an agency and are looking for ways to grow it, this guide is written for your clients, not for you.
 
 ## What Should You Decide Before You Talk to Any SEO Agency?
 
@@ -103,6 +106,20 @@ Any one of these is reason to walk away:
 | No questions about your business before the quote | The quote isn't based on your site or goals. |
 | Prices far below the market | Usually means automated work or no real work at all. |
 
+## How Do You Choose an SEO Agency for Your Type of Business?
+
+The 12 questions apply to everyone, but what counts as a good answer depends on how you sell. Weight the follow-ups below for your business model.
+
+**Local service businesses** (trades, clinics, law firms, auto repair). Ask how the agency handles Google Business Profile, reviews and city or service-area landing pages, and which numbers it reports from the profile: views, website clicks and phone calls. In one RiseRidge engagement, a mobile auto-glass shop in Charlotte, NC launched 6 local landing pages and its Google Business Profile drew 1,747 views, 82 website clicks and 71 phone calls in 90 days. Expect a local agency to talk in calls and bookings, not only rankings. Our guide to [local SEO for auto repair shops](/blog/local-seo-auto-repair-shops/) shows what that work looks like.
+
+**Ecommerce and Shopify stores.** Ask about duplicate product URLs, collection pages, Product structured data and how the agency attributes revenue to organic search. Ask whether it reports organic sales and first-time customers, not just sessions. Our [Shopify SEO checklist](/blog/shopify-seo-checklist/) gives you the technical baseline to test their answers against.
+
+**B2B and SaaS companies.** Sales cycles are long and the buyer often researches for weeks. Ask how the agency plans content for each stage of that research and how it connects organic visits to demo requests or trials in your CRM. A SaaS case study with organic revenue numbers is worth more than one with traffic alone.
+
+**Sites built on JavaScript frameworks.** If your site is a single-page app or relies on client-side rendering, ask the agency how it checks what Google actually renders and whether its people can work with your developers on rendering fixes. A technical SEO agency should be able to explain this without jargon. Our [technical SEO audit checklist](/blog/technical-seo-audit-checklist/) covers the crawl and indexing checks to ask about.
+
+Whatever your model, ask how the agency will report progress. Transparent reporting means you can see the work shipped and the business numbers in the same report, and you can check both in your own accounts.
+
 ## How Do You Compare SEO Agencies Side by Side?
 
 After the calls, score each agency from 1 to 5 on the criteria below. Weight the ones that matter most for your business. The table is a starting point; change the weights to fit.
@@ -139,6 +156,10 @@ If you reach the end of month two with no shipped work and no clear plan, raise 
 ### How many SEO agencies should I talk to before choosing one?
 
 Three is usually enough to compare. Ask each one the same questions so you can line the answers up side by side, and score them on the same criteria. Talking to many more tends to make the choice harder, not better.
+
+### What should I look for when comparing SEO agencies?
+
+Look for a written 90-day plan, a monthly scope with quantities, success measured in leads or revenue, a case study from a business like yours and contract terms that let you leave. Score each agency on the same criteria so the comparison is fair.
 
 ### How much should I pay an SEO agency?
 
