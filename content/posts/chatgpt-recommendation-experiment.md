@@ -48,7 +48,7 @@ Looking at what the consistently-named firms had in common, three things separat
 
 Legal is an unusually directory-dense category, so do not port the specifics across without checking. The *mechanism*, though, generalises cleanly.
 
-Every category has a set of sources that AI answers lean on. For SaaS it might be review platforms and comparison sites. For local services, maps and review aggregators. For B2B, industry press and analyst coverage. The question is not whether your category has this layer — it is whether you have identified it and whether you are present in it.
+Every category has a set of sources that AI answers lean on. For SaaS it might be review platforms and comparison sites. For local services, maps and review aggregators; our guide to [SEO for auto repair shops](/blog/local-seo-auto-repair-shops/) shows how a local business builds presence there. For B2B, industry press and analyst coverage. The question is not whether your category has this layer — it is whether you have identified it and whether you are present in it.
 
 The generalisable lesson is this: **your website is where you get cited, but third-party sources are where you get considered.** If you are absent from the second, the first never gets a chance.
 

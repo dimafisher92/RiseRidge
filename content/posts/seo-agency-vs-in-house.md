@@ -152,7 +152,7 @@ For most small and mid-sized businesses, an agency costs less than a full-time h
 
 ### Can a small business do SEO in-house?
 
-Yes, for the basics. An owner or marketer can handle Google Business Profile updates, simple on-page fixes and regular content. Technical problems and competitive markets are where outside help usually pays off.
+Yes, for the basics. An owner or marketer can handle Google Business Profile updates, simple on-page fixes and regular content. Technical problems and competitive markets are where outside help usually pays off. Our guide to [SEO for auto repair shops](/blog/local-seo-auto-repair-shops/) shows which local tasks an owner can handle and which ones a provider usually takes on.
 
 ### What is a hybrid SEO model?
 

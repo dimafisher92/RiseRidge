@@ -109,7 +109,7 @@ Run any quote through these checks:
 2. **Is the contract flexible?** Month-to-month terms let you leave if results stall. RiseRidge works month-to-month with no long-term lock-in.
 3. **Who does the work?** Ask whether the people on the call are the people doing the work.
 4. **How is success measured?** Look for organic traffic, leads and revenue, not only rankings.
-5. **Is there proof?** Ask for case studies with real numbers. Ours are on the [case studies page](/case-studies/), for example a mobile auto-glass shop in Charlotte, NC whose average Google position moved from 15.5 to 10.1 in the first 90 days.
+5. **Is there proof?** Ask for case studies with real numbers. Ours are on the [case studies page](/case-studies/), for example a mobile auto-glass shop in Charlotte, NC whose average Google position moved from 15.5 to 10.1 in the first 90 days. Our guide to [SEO for auto repair shops](/blog/local-seo-auto-repair-shops/) shows what that work included.
 
 ## When Does SEO Pay Back?
 
