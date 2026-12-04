@@ -29,7 +29,7 @@ Treat averages as a rough guide. They are estimates built from price bands, and 
 
 ## What Are the Common SEO Pricing Models?
 
-There are three models. Each fits a different situation.
+There are three models. Each fits a different situation, and our comparison of [SEO retainer vs project pricing](/blog/seo-retainer-vs-project-pricing/) goes deeper on choosing between the two most common ones.
 
 ### Monthly retainer
 
