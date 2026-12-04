@@ -41,7 +41,7 @@ Neither column is better across the board. The right choice depends on which row
 
 The honest answer is that the two are hard to compare line by line, because one is a fee and the other is a salary plus overhead. Here are the best public numbers we could verify.
 
-**Agency fees.** In [Ahrefs' poll of 439 SEO providers](https://ahrefs.com/blog/seo-pricing/), agencies charged $3,209 per month on average, against $1,348 for freelancers and $3,250 for consultancies. Most businesses spend between $500 and $5,000 per month. For local SEO, agencies averaged $1,819 per month. Our guide to [how much SEO costs](/blog/how-much-does-seo-cost/) breaks these figures down by pricing model.
+**Agency fees.** Agencies charge either a monthly retainer or a fixed project fee (see [SEO retainer vs project pricing](/blog/seo-retainer-vs-project-pricing/) for when each fits). In [Ahrefs' poll of 439 SEO providers](https://ahrefs.com/blog/seo-pricing/), agencies charged $3,209 per month on average, against $1,348 for freelancers and $3,250 for consultancies. Most businesses spend between $500 and $5,000 per month. For local SEO, agencies averaged $1,819 per month. Our guide to [how much SEO costs](/blog/how-much-does-seo-cost/) breaks these figures down by pricing model.
 
 **In-house salaries.** [Ahrefs' 2024 SEO salary survey](https://ahrefs.com/blog/seo-salary/) of 234 SEOs found a median annual salary of $58,288. Median salaries by role were:
 
