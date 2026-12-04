@@ -1,5 +1,5 @@
 ---
-title: "SEO Retainer vs Project Pricing: Which Model Fits You?"
+title: "SEO Retainer vs Project Pricing: Which Fits You?"
 excerpt: "SEO retainer vs project pricing: how each model works, what it fits, the contract terms to check, and a simple way to compare SEO proposals side by side."
 date: 2026-12-04T11:00:00.000Z
 category: SEO Strategy
