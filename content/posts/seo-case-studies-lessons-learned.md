@@ -43,7 +43,7 @@ The industries look unrelated. The sequence of work that produced these results 
 
 Almost every engagement starts with a site that search engines can crawl but cannot fully understand: generic titles, missing structured data, broken internal links and unlabelled images. Content and links cannot make up for that.
 
-The auto-glass shop is the clearest example. Over its first 90 days, 114 technical faults were fixed and its site health score went from 0 to 91/100, a 92% fix rate. In the same window its average Google position moved from 15.5 to 10.1, and 519 of the 1,000 tracked terms reached the top 10. The beachfront resort followed the same pattern: site health 50 → 94 alongside 14.9x organic visitors in 90 days. For the catering company, site health went from 61 to 92.
+The auto-glass shop is the clearest example. Over its first 90 days, 114 technical faults were fixed and its site health score went from 0 to 91/100, a 92% fix rate. In the same window its average Google position moved from 15.5 to 10.1, and 519 of the 1,000 tracked terms reached the top 10. The beachfront resort followed the same pattern: site health 50 → 94 alongside 14.9x organic visitors in 90 days. For the catering company, site health went from 61 to 92; our [catering SEO guide](/blog/catering-seo/) shows how that groundwork fits a caterer's site.
 
 **What to do with this:** start any SEO program with a crawl and a prioritized fix list. Our [technical SEO audit checklist](/blog/technical-seo-audit-checklist/) covers the order we use. If you want a quick baseline first, run your homepage through the free [SEO checker](/seo-checker).
 

@@ -90,7 +90,7 @@ A restaurant site needs a few pages that each answer a real question clearly.
 
 ### Catering and event pages are search magnets
 
-Catering searches are high-value and less competitive than "restaurant near me". A dedicated catering page that names the event types you handle and the cities you deliver to can rank for searches like "office lunch catering [city]" or "wedding catering [neighborhood]". If you serve several towns, add a page for each one only when you have something specific to say: delivery times, local venues you work with, popular orders in that area. Pages that only swap the city name tend to perform poorly.
+Catering searches are high-value and less competitive than "restaurant near me". A dedicated catering page that names the event types you handle and the cities you deliver to can rank for searches like "office lunch catering [city]" or "wedding catering [neighborhood]". If you serve several towns, add a page for each one only when you have something specific to say: delivery times, local venues you work with, popular orders in that area. Pages that only swap the city name tend to perform poorly. If catering is your main business, our [catering SEO guide](/blog/catering-seo/) covers the event-type pages, quote forms and review routine in detail.
 
 ### Target nearby landmarks
 

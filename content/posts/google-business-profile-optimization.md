@@ -30,7 +30,7 @@ Google also states that you cannot pay for a better local ranking. That is why t
 Search for your business on Google or Maps first. If a listing already exists, claim it instead of creating a duplicate. If not, create one from the Business Profile manager.
 
 1. Enter your business name exactly as it appears on your sign, invoices and website.
-2. Add a real street address if customers visit you. If you travel to customers, set a service area and hide the address.
+2. Add a real street address if customers visit you. If you travel to customers, set a service area and hide the address. Caterers face this choice often; our [catering SEO guide](/blog/catering-seo/) walks through storefront, service-area and hybrid setups.
 3. Complete the verification method Google offers for your business.
 4. Wait for confirmation before making large edits.
 
