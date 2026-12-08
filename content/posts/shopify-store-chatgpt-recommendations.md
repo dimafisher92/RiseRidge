@@ -133,6 +133,8 @@ Our step-by-step method is in [how to check if ChatGPT recommends your brand](/b
 
 Start with the products that already sell. Improvements there pay back fastest and give you a clean before-and-after comparison.
 
+If you want a team to run this plan, our [Shopify SEO agency](/shopify-seo/) page covers how we combine classic and AI search work for stores.
+
 ## FAQ
 
 ### Does Shopify automatically list my products in ChatGPT?

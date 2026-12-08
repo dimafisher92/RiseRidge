@@ -150,6 +150,8 @@ Work through this in order. Each step builds on the one before it.
 10. Have every new page reviewed against your state bar's advertising rules.
 11. Re-run your AI prompts and check map pack positions every month.
 
+For help with the map pack and practice-area pages, see our [local SEO services](/local-seo/).
+
 ## FAQ
 
 ### Is SEO worth it for a law firm?

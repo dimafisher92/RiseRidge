@@ -176,6 +176,8 @@ Work through these in order. The early steps are quick and usually move results 
 11. Claim the main directories and earn a few local links.
 12. Check map pack positions, calls and AI mentions every month.
 
+If you would rather have a team work through this list, see our [local SEO services](/local-seo/).
+
 ## FAQ
 
 ### How long does local SEO take for an auto repair shop?
