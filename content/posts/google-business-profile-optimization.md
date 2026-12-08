@@ -135,6 +135,8 @@ Fixing these usually costs nothing but time, and it is the cheapest local SEO wo
 9. Website details match the profile
 10. Monthly check of performance numbers
 
+Your profile is one part of local visibility. Our [local SEO services](/local-seo/) page shows how we connect it with on-site pages, reviews and citations.
+
 ## FAQ
 
 ### How long does Google Business Profile optimization take?

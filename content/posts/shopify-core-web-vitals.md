@@ -142,6 +142,8 @@ Lab scores in PageSpeed Insights change as soon as the fix is live. Field data, 
 
 Log the date of each change. If a score drops later, a dated list of app installs and theme edits is usually the fastest way to find the cause. Our [case studies](/case-studies/) show how technical fixes fit into wider Shopify SEO programs.
 
+If you want speed work handled as part of a wider program, see our [Shopify SEO services](/shopify-seo/).
+
 ## FAQ
 
 ### What are good Core Web Vitals scores for a Shopify store?

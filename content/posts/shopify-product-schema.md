@@ -161,6 +161,8 @@ For a DTC accessories brand, the first 40 days included Product structured data 
 
 The honest takeaway: product schema rarely moves rankings on its own. It makes your listings richer, keeps your data consistent for Google and AI assistants, and removes errors that quietly cost you eligibility. That is why we fix it early in every e-commerce engagement.
 
+Product schema is one workstream in our [Shopify SEO services](/shopify-seo/), alongside collections, speed and content.
+
 ## FAQ
 
 ### Does Shopify add product schema automatically?

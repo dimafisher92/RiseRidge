@@ -105,6 +105,8 @@ If you hire an agency for GEO, ask it to show you this tracking for its own bran
 - **Stuffing the page with keywords or "AI-optimized" phrases.** Clear writing beats formulaic wording.
 - **Measuring once.** AI answers shift between runs and over time, so one check proves little.
 
+If you want this done for your brand, our [generative engine optimization agency](/ai-seo-agency/) page explains how we approach it.
+
 ## FAQ
 
 ### Is GEO the same as AEO?

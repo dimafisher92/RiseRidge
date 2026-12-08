@@ -150,6 +150,8 @@ A citation is a link to your page. A mention is your brand named in the answer t
 
 Start with the pages that already earn impressions. They are the cheapest to improve and give you a clean before-and-after.
 
+If you want a team to run this plan, see our [generative engine optimization agency](/ai-seo-agency/) page.
+
 ## FAQ
 
 ### Is there a way to submit my site to Google AI Overviews?

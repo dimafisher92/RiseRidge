@@ -123,6 +123,8 @@ SEO is not a one-off project. Put these on a calendar:
 
 When you change a product or collection URL, set up a redirect. When you discontinue a product with backlinks, redirect it to the nearest relevant page rather than deleting it.
 
+If you would rather hand this checklist to a team, our [Shopify SEO agency](/shopify-seo/) page explains how we run it for growing stores.
+
 ## FAQ
 
 ### Is Shopify good for SEO?

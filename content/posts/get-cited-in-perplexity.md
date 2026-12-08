@@ -124,6 +124,8 @@ Start with pages that already rank for something. A page nobody can find through
 
 If you want help seeing where you stand, [Rank on AI](/rank-on-ai/) tracks brand mentions across ChatGPT, Claude, Gemini and Perplexity, and our free [SEO checker](/seo-checker/) covers the on-page and technical basics that retrieval depends on. For a worked example of results from technical and content work, see our [case studies](/case-studies/).
 
+If you want help across Perplexity, ChatGPT and Google's AI answers, see our [generative engine optimization agency](/ai-seo-agency/) page.
+
 ## FAQ
 
 ### Is there a way to submit my site to Perplexity?
