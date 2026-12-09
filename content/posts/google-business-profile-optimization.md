@@ -120,7 +120,7 @@ These errors show up again and again on profiles that stall:
 - **Inconsistent details.** A different phone number on the profile, the website and directories makes your data harder to trust.
 - **One-time setup.** Treat the profile as a living asset. Put a monthly reminder in your calendar to check photos, hours, reviews and questions.
 
-Fixing these usually costs nothing but time, and it is the cheapest local SEO work available to most businesses. If you would rather hire help, ask each agency to show Google Business Profile results for a business like yours; our guide to [choosing an SEO agency](/blog/how-to-choose-an-seo-agency/) covers the rest of the vetting.
+Fixing these usually costs nothing but time, and it is the cheapest local SEO work available to most businesses. If you would rather hire help, ask each agency to show Google Business Profile results for a business like yours; our guide to [choosing an SEO agency](/blog/how-to-choose-an-seo-agency/) covers the rest of the vetting, and our guide to [SEO agency cost](/blog/how-much-does-seo-cost/) shows typical monthly fees for local work.
 
 ## Google Business Profile Optimization Checklist
 

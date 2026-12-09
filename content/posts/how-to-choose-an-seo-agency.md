@@ -22,7 +22,7 @@ Agencies are good at selling. You will compare them more fairly if you walk in w
 
 **1. The business goal.** "More traffic" is not a goal. Write down the result that matters: more booked calls, more online orders, more first-time customers, more quote requests from a specific city. Startups can use the revenue metrics in our [SEO for startups](/blog/seo-for-startups/) guide as a starting point. Every question below gets easier when the agency has to answer against that goal.
 
-**2. Your budget range.** SEO pricing varies a lot. In [Ahrefs' poll of 439 SEO providers](https://ahrefs.com/blog/seo-pricing/), agencies charged $3,209 per month on average, against roughly $1,349 for freelancers. Our guide to [how much SEO costs](/blog/how-much-does-seo-cost/) explains the pricing models in detail. Knowing your range keeps you from wasting calls on agencies built for a different budget.
+**2. Your budget range.** SEO pricing varies a lot. In [Ahrefs' poll of 439 SEO providers](https://ahrefs.com/blog/seo-pricing/), agencies charged $3,209 per month on average, against roughly $1,349 for freelancers. Our guide to [SEO agency cost](/blog/how-much-does-seo-cost/) explains monthly prices and pricing models in detail. Knowing your range keeps you from wasting calls on agencies built for a different budget.
 
 **3. Whether you need an agency at all.** If organic search is already a core channel and your site ships changes every week, an in-house hire or a hybrid setup may suit you better. Our comparison of [SEO agency vs. in-house SEO](/blog/seo-agency-vs-in-house/) walks through that decision.
 

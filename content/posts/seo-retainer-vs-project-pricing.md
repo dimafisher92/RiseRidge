@@ -11,7 +11,7 @@ coverImage: /uploads/seoretainervsprojectpricinghero.svg
 
 Choose a project when you need one defined job done, such as an audit, a site migration or a set of landing pages. Choose a retainer when search is a channel you want to grow month after month, because rankings, content and AI-search visibility keep moving after any single project ends. Many businesses do both: a short project to fix the foundations, then a smaller monthly retainer to build on them.
 
-This guide explains how each pricing model works, what each one fits, which contract terms matter more than the price, and how to compare two SEO proposals that are priced in different ways. For price ranges by business type, see our guide to [how much SEO costs](/blog/how-much-does-seo-cost/).
+This guide explains how each pricing model works, what each one fits, which contract terms matter more than the price, and how to compare two SEO proposals that are priced in different ways. For monthly price ranges by business type, see our guide to [what an SEO agency costs](/blog/how-much-does-seo-cost/).
 
 ## What Is the Difference Between an SEO Retainer and Project Pricing?
 
