@@ -110,7 +110,7 @@ Use this list on agency case studies, including ours, before you trust a number:
 - [ ] **Brand vs non-brand.** Are gains driven by people searching the company name, or by new customers finding it?
 - [ ] **Disclaimer.** Does it say results vary? A case study that promises the same result for you is a red flag.
 
-If an agency cannot answer these, treat the headline as marketing, not evidence. Our guide on [how to choose an SEO agency](/blog/how-to-choose-an-seo-agency/) has more questions to ask before you sign.
+If an agency cannot answer these, treat the headline as marketing, not evidence. Our guide on [how to choose an SEO agency](/blog/how-to-choose-an-seo-agency/) has more questions to ask before you sign, and our guide to [what an SEO agency costs per month](/blog/how-much-does-seo-cost/) helps you judge the price.
 
 ## What These Case Studies Mean for Your Plan
 
