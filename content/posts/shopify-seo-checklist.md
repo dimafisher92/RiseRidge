@@ -2,6 +2,7 @@
 title: The Shopify SEO Checklist for 2026
 excerpt: "A practical Shopify SEO checklist for 2026: technical setup, collection and product pages, schema, speed, content and AI search, in the order to do them."
 date: 2026-10-30T11:00:00.000Z
+updated: 2026-12-10
 category: SEO Strategy
 keyword: shopify seo checklist
 author:
@@ -12,6 +13,24 @@ coverImage: /uploads/shopifyseochecklisthero.svg
 A Shopify SEO checklist is an ordered list of fixes that help search engines crawl, understand and rank your store: a clean technical base first, then collection and product pages, structured data, speed, content and finally visibility in AI answers. Work through it top to bottom, because later steps depend on earlier ones. Strong product copy on a page Google cannot index earns nothing.
 
 This checklist is written for store owners and marketers who manage their own Shopify store. Each section says what to check, why it matters and how to fix it.
+
+### The Shopify SEO checklist at a glance
+
+| Step | What to check | Typical time |
+|---|---|---|
+| 1. Indexing basics | Search Console, sitemap, one domain version, robots.txt, stray noindex tags | 1 hour |
+| 2. Duplicate URLs | Canonicals on collection-path products, filter and variant URLs | 1–2 hours |
+| 3. Collection pages | Title, H1, intro copy and one primary keyword per collection | 30 minutes per collection |
+| 4. Product pages | Unique copy, handles, alt text, buyer questions, real reviews | 20 minutes per product |
+| 5. Titles and meta descriptions | Written for every page that earns revenue, not left on theme defaults | A day for a mid-size catalog |
+| 6. Structured data | Product, Organization and BreadcrumbList with no errors | 1–2 hours to audit |
+| 7. Speed | Apps, images, hero media, third-party tags | Half a day |
+| 8. Content | Buying guides and FAQs that link to collections | Ongoing |
+| 9. AI search | Crawler access, direct answers, consistent product facts | 1–2 hours |
+| 10. International stores | Hreflang and translated metadata for each market | Varies by store |
+| 11. Measurement | Organic and AI-referral sales, not just rankings | 30 minutes a month |
+
+The time column assumes you already know your way around Shopify admin. Work in order, and don't move on until the step before it is clean.
 
 ## What Should You Check First on a Shopify Store?
 
@@ -63,6 +82,20 @@ Use this checklist for every product that matters to revenue, starting with your
 5. **Reviews that are real.** Collect reviews from actual customers and display them on the page. Never invent or buy them.
 6. **Clear availability and price.** Out-of-stock products should stay live with a back-in-stock option, unless the product is gone for good, in which case redirect it to the closest collection.
 
+## How Do You Write Title Tags and Meta Descriptions at Scale?
+
+Every product, collection, page and blog post in Shopify has a "Search engine listing" section at the bottom of its edit screen. That is where you set the title tag, meta description and URL handle. If you leave it empty, Shopify falls back to the product name and the first lines of the description. On most stores that means hundreds of pages with weak, repetitive snippets.
+
+A workable process for a catalog of any size:
+
+1. **Export the list.** Export your products as CSV. The file includes SEO title and SEO description columns, so you can see every gap in one sheet.
+2. **Sort by revenue.** Start with the products and collections that already sell. A better snippet on a page that ranks on page one can lift clicks without any change in position.
+3. **Use a pattern, then edit by hand.** A pattern such as `[Product name] – [key attribute] | [Brand]` gets every page to a decent baseline. Then rewrite the top sellers individually around the phrase shoppers actually search.
+4. **Write descriptions as a reason to click.** Name the product, the main benefit and one concrete detail (material, size, shipping or guarantee) in about 150 characters.
+5. **Re-import and spot-check.** Import the edited CSV, then open a sample of pages to confirm nothing broke.
+
+This is unglamorous work, and it pays. For a DTC accessories brand on Shopify, our first 40 days included 38 title tags, 186 meta descriptions, alt text on 210 images and Product structured data on 175 pages. Over that period organic sales rose 24.5% against the 40 days before, and page-one rankings went from 20 to 63 of 146 tracked buying-intent keywords. The metadata was part of a wider program, so treat it as one ingredient rather than the whole recipe.
+
 ## How Do You Add Structured Data to Shopify?
 
 Structured data is code that labels your content (price, availability, reviews) so search engines can read it without guessing. Most current Shopify themes output basic Product schema. Verify rather than assume; our [Shopify product schema guide](/blog/shopify-product-schema/) shows how to audit and fix it field by field.
@@ -110,6 +143,40 @@ Shoppers now ask ChatGPT, Perplexity and Google's AI features for product recomm
 
 For the full process, see [how to get your Shopify store recommended by ChatGPT](/blog/shopify-store-chatgpt-recommendations/), and use the [Rank on AI](/rank-on-ai/) tool to see how AI assistants currently describe your brand.
 
+## How Do You Handle SEO for Multiple Shopify Stores or Languages?
+
+Many brands sell in more than one country or language, either through one store with several markets or through separate stores. Search engines need to know which version to show to which shopper, or the versions compete with each other.
+
+- **Add hreflang tags.** They tell Google that `/en/` and `/es/` (or two domains) are translations of the same page. Google's guide to [localized versions of a page](https://developers.google.com/search/docs/specialty/international/localized-versions) explains the format. Check that each version lists all the others and itself.
+- **Translate the metadata, not just the body.** A Spanish product page with an English title tag and meta description underperforms in Spanish search.
+- **Do separate keyword research per market.** Shoppers in different countries use different words for the same product, so a direct translation often misses the phrase people search.
+- **Give each store its own Search Console property** so you can see indexing problems and queries per market.
+
+For a DTC travel-bag brand that runs an English and a Spanish Shopify store, organic clicks grew 106% on the English store and 189% on the Spanish one, and flagship organic revenue rose 102%.
+
+## Which Shopify SEO Mistakes Should You Avoid?
+
+| Mistake | Why it hurts | What to do instead |
+|---|---|---|
+| Changing product handles without a reason | Breaks links and resets signals, even with a redirect | Change a handle only when the old one is misleading |
+| Deleting discontinued products | Loses any links and rankings the page had | Redirect to the closest collection or replacement |
+| Copying manufacturer descriptions | Many other stores have the same text | Write your own copy for the products that matter |
+| Leaving theme-default titles | Snippets look identical and earn fewer clicks | Write titles for revenue pages first |
+| Installing an app for every small task | Each app can add scripts that slow every page | Audit apps each quarter and remove unused code |
+| Marking up reviews you don't show | Breaks Google's structured data guidelines | Only mark up reviews visible on the page |
+| Two pages chasing one keyword | They split relevance and neither ranks well | One primary keyword per URL |
+
+## How Do You Measure Shopify SEO Results?
+
+Rankings are an early signal, not the result. Track these instead:
+
+- **Organic sessions and sales in Shopify.** Shopify's reports break down sessions and sales by referrer and channel. Use the same report every month so the numbers stay comparable.
+- **First-time customers from organic search.** New customers show whether search is growing the business or just catching people who already know your brand.
+- **Clicks and impressions in Search Console**, split into branded and non-branded queries. Non-branded growth is the clearest sign that SEO is reaching new shoppers.
+- **AI referrals.** Visits from ChatGPT, Perplexity and similar tools show up as referral traffic. Track them as a separate line, because they behave differently from Google visits.
+
+The AI line is worth watching. For the DTC accessories brand above, ChatGPT became the #2 organic source of new-customer sales after Google, and revenue per ChatGPT visit was $5.03 against $2.18 per Google visit. Weekly ChatGPT visits rose sharply after the first round of structured data went live. That is a correlation, not proof of cause, but it is why AI visibility belongs on a Shopify SEO checklist at all. Our [AI search visibility guide](/blog/ai-search-visibility-guide/) covers what to track, and you can [check whether ChatGPT recommends your brand](/blog/check-if-chatgpt-recommends-your-brand/) in a few minutes.
+
 ## How Do You Maintain Shopify SEO Over Time?
 
 SEO is not a one-off project. Put these on a calendar:
@@ -142,6 +209,14 @@ Not to get started. Shopify lets you edit titles, descriptions, handles, alt tex
 ### Should I use the blog on my Shopify store or a separate site?
 
 Keep it on your store's domain (for example `yourstore.com/blogs/news`). Content on the same domain passes relevance and links directly to your collections and products.
+
+### How much does Shopify SEO cost?
+
+It depends on the size of your catalog and how much is broken. A one-off audit and cleanup suits a small store with a clean theme. A store with thousands of products, several markets or a content plan usually needs ongoing work. Our guide to [SEO retainer vs project pricing](/blog/seo-retainer-vs-project-pricing/) compares the two models. We work month to month with no long-term lock-in, so you can stop if the results don't come.
+
+### Should I do Shopify SEO myself or hire an agency?
+
+You can do the first half of this checklist yourself: indexing basics, duplicates, titles and the app audit. Hiring helps when the catalog is large, when you sell in several markets, or when you want content and AI search handled as an ongoing program. If that sounds like your store, see our [Shopify SEO services](/shopify-seo/).
 
 ### How do I check my store's SEO quickly?
 
