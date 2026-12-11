@@ -85,7 +85,7 @@ Everything should sit in your company's accounts: Search Console, Analytics, you
 
 ### 11. What are the contract terms?
 
-Ask about minimum length, notice period and what happens to work in progress if you cancel. SEO takes time: in [Ahrefs' polls of 3,680 people](https://ahrefs.com/blog/how-long-does-seo-take/), the most common answer was three to six months before results show. A fair agency asks for enough time to do the work but doesn't lock you into a year with no exit. Our guide to [SEO retainer vs project pricing](/blog/seo-retainer-vs-project-pricing/) lists the contract terms worth checking line by line. RiseRidge works month-to-month with no long-term lock-in.
+Ask about minimum length, notice period and what happens to work in progress if you cancel (our guide to [month-to-month SEO contracts](/blog/month-to-month-seo-contract/) walks through each of these terms). SEO takes time: in [Ahrefs' polls of 3,680 people](https://ahrefs.com/blog/how-long-does-seo-take/), the most common answer was three to six months before results show. A fair agency asks for enough time to do the work but doesn't lock you into a year with no exit. Our guide to [SEO retainer vs project pricing](/blog/seo-retainer-vs-project-pricing/) lists the contract terms worth checking line by line. RiseRidge works month-to-month with no long-term lock-in.
 
 ### 12. Do you work with my direct competitors?
 
