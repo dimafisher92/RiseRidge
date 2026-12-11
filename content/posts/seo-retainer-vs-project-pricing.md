@@ -97,7 +97,7 @@ The pricing model matters less than the terms around it. Two retainers at the sa
 
 ### Month-to-month vs 6- and 12-month minimums
 
-Providers who ask for a long minimum argue that SEO needs time to show results, which is true. But time to show results is a reason to stay, not a reason to be locked in. A month-to-month agreement with a 30-day notice period keeps the provider earning your business every month, and a provider confident in its work rarely needs more than that.
+Providers who ask for a long minimum argue that SEO needs time to show results, which is true. But time to show results is a reason to stay, not a reason to be locked in. A month-to-month agreement with a 30-day notice period keeps the provider earning your business every month, and a provider confident in its work rarely needs more than that. Our guide to [month-to-month SEO contracts](/blog/month-to-month-seo-contract/) covers the clauses to check in that kind of agreement.
 
 If a provider does insist on a minimum, ask for a break clause: if agreed milestones are missed by a set date, you can leave without a penalty. RiseRidge works month-to-month with no long-term lock-in, and our team is senior-only, so the people who scope the work are the people who do it.
 

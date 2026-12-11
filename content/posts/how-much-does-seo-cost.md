@@ -54,7 +54,7 @@ The same monthly fee can come with very different commitments. Some agencies ask
 | Fixed term (6 to 12 months) | Predictable scope for the agency; you are committed even if results stall | Is there an exit clause? What happens if agreed deliverables are missed? |
 | Project, then retainer | A defined setup project, followed by a smaller ongoing fee | What does the project hand over, and what does the retainer add after it? |
 
-A long contract is not automatically a bad sign, since SEO takes months to show results. But the agency should be able to explain why it needs the commitment. RiseRidge works month to month with a senior-only team and no long-term lock-in.
+A long contract is not automatically a bad sign, since SEO takes months to show results. But the agency should be able to explain why it needs the commitment. Our guide to [month-to-month SEO contracts](/blog/month-to-month-seo-contract/) lists what a fair rolling agreement includes and the red flags to avoid. RiseRidge works month to month with a senior-only team and no long-term lock-in.
 
 ## What Affects the Price of SEO?
 
