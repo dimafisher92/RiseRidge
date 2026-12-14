@@ -103,7 +103,7 @@ A common split looks like this:
 | Works with developers to ship changes | Handles links, digital PR and local listings |
 | Reviews and approves agency work | Brings data from many sites and new tactics |
 
-This works well when the internal person is a marketer who understands SEO but does not have time to do everything. The agency adds hands and specialist skills; the internal owner keeps the work aligned with the business. It also reduces the risk of a single person leaving.
+This works well when the internal person is a marketer who understands SEO but does not have time to do everything. The agency adds hands and specialist skills; the internal owner keeps the work aligned with the business. Software companies often run this setup with a [SaaS SEO agency](/blog/saas-seo-agency/) handling comparison, integration and technical work. It also reduces the risk of a single person leaving.
 
 For the hybrid model to work, agree on who decides what. The in-house owner should set goals and approve changes. The agency should report against those goals, not against its own list of tasks.
 

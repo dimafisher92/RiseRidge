@@ -91,7 +91,7 @@ There are three realistic options, and many startups move between them as they g
 | Freelancer | A defined project: a technical audit, a set of landing pages, a migration | Gaps between strategy, writing and development |
 | Agency | Teams that need strategy, content and technical work at the same time | Paying for junior staff or long contracts you can't exit |
 
-Our guide to [SEO agency vs in-house](/blog/seo-agency-vs-in-house/) breaks down cost and timing in more detail. Whichever route you take, ask who will actually do the work and what will ship in the first 90 days. Our list of questions for [choosing an SEO agency](/blog/how-to-choose-an-seo-agency/) covers the rest.
+Our guide to [SEO agency vs in-house](/blog/seo-agency-vs-in-house/) breaks down cost and timing in more detail. Whichever route you take, ask who will actually do the work and what will ship in the first 90 days. If you are a software company leaning toward outside help, our guide to [hiring a SaaS SEO agency](/blog/saas-seo-agency/) covers the page types and metrics to expect. Our list of questions for [choosing an SEO agency](/blog/how-to-choose-an-seo-agency/) covers the rest.
 
 Contract terms matter more for a startup than for an established business. Your priorities may change after the next funding round or product pivot, so avoid a 12-month minimum on day one. RiseRidge works month-to-month with no long-term lock-in, and the team is senior-only, so the people who scope the work are the ones who do it.
 
