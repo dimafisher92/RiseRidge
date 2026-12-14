@@ -114,7 +114,7 @@ The 12 questions apply to everyone, but what counts as a good answer depends on 
 
 **Ecommerce and Shopify stores.** Ask about duplicate product URLs, collection pages, Product structured data and how the agency attributes revenue to organic search. Ask whether it reports organic sales and first-time customers, not just sessions. Our [Shopify SEO checklist](/blog/shopify-seo-checklist/) gives you the technical baseline to test their answers against.
 
-**B2B and SaaS companies.** Sales cycles are long and the buyer often researches for weeks. Ask how the agency plans content for each stage of that research and how it connects organic visits to demo requests or trials in your CRM. A SaaS case study with organic revenue numbers is worth more than one with traffic alone.
+**B2B and SaaS companies.** Sales cycles are long and the buyer often researches for weeks. Ask how the agency plans content for each stage of that research and how it connects organic visits to demo requests or trials in your CRM. A SaaS case study with organic revenue numbers is worth more than one with traffic alone. For a deeper list of software-specific questions, see our guide to [choosing a SaaS SEO agency](/blog/saas-seo-agency/).
 
 **Sites built on JavaScript frameworks.** If your site is a single-page app or relies on client-side rendering, ask the agency how it checks what Google actually renders and whether its people can work with your developers on rendering fixes. A technical SEO agency should be able to explain this without jargon. Our [technical SEO audit checklist](/blog/technical-seo-audit-checklist/) covers the crawl and indexing checks to ask about.
 
