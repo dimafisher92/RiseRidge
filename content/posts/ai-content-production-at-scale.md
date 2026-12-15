@@ -1,5 +1,5 @@
 ---
-title: How RiseRidge Builds AI-Assisted Content at Scale Without Sacrificing Quality
+title: "How RiseRidge Builds AI-Assisted Content at Scale"
 excerpt: 'Publishing more content isn''t the goal — publishing the right content, faster, without the usual quality tradeoffs. Here''s the production system behind it.'
 date: 2025-07-22T09:00:00.000Z
 category: Content Marketing

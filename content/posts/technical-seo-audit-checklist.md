@@ -1,6 +1,6 @@
 ---
 title: Technical SEO Audit Checklist for 2026
-excerpt: A prioritized technical SEO audit checklist for 2026 covering crawlability, indexation, Core Web Vitals, schema and AI crawler access, with fixes in the order to do them.
+excerpt: "A prioritized technical SEO audit checklist for 2026: crawlability, indexation, Core Web Vitals, schema and AI crawler access, with fixes in order."
 date: 2025-02-18T09:00:00.000Z
 updated: 2026-11-03T11:00:00.000Z
 category: Technical SEO

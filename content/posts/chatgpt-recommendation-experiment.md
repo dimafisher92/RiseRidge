@@ -1,5 +1,5 @@
 ---
-title: 'We Asked ChatGPT to Recommend a Lawyer 15 Times. The Same Names Kept Winning.'
+title: "We Asked ChatGPT to Recommend a Lawyer 15 Times"
 excerpt: 'We ran 15 recommendation prompts across five US cities. Every shortlist came from the same third-party directories — and not one cited a law firm''s own website.'
 date: 2026-08-05T09:00:00.000Z
 category: Industry Insights

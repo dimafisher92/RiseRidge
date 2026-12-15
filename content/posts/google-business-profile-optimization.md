@@ -1,5 +1,5 @@
 ---
-title: "Google Business Profile Optimization: A Step-by-Step Guide"
+title: "Google Business Profile Optimization, Step by Step"
 excerpt: "A practical Google Business Profile optimization guide: verify, choose categories, complete every field, add photos, earn reviews and track results."
 date: 2026-11-02T11:00:00.000Z
 category: SEO Strategy

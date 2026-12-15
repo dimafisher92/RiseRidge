@@ -1,5 +1,5 @@
 ---
-title: 'SEO in 2026: Five Shifts Reshaping How Growth-Stage Brands Compete'
+title: "SEO in 2026: Five Shifts for Growth-Stage Brands"
 excerpt: 'Zero-click search, AI answer engines, and shrinking organic real estate aren''t hypothetical anymore. Here''s what''s actually changing — and what still works.'
 date: 2026-01-20T09:00:00.000Z
 category: Industry Insights
