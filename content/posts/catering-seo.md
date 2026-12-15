@@ -1,5 +1,5 @@
 ---
-title: "Catering SEO: How Caterers Get Booked From Google and Maps"
+title: "Catering SEO: How Caterers Get Booked From Google"
 excerpt: "Catering SEO for owners: win the map pack, build a page for each event type and city you serve, earn reviews after every event and turn searches into quote requests."
 date: 2026-12-07T11:00:00.000Z
 category: Industry Insights

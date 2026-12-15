@@ -1,5 +1,5 @@
 ---
-title: "SaaS SEO Agency: What a Good One Does and How to Choose"
+title: "SaaS SEO Agency: What It Does and How to Choose"
 excerpt: "What a SaaS SEO agency should do (comparison, integration and use-case pages, technical SEO for apps), how to vet one, what it costs and which metrics matter."
 date: 2026-12-14T11:00:00.000Z
 category: SEO Strategy

@@ -1,5 +1,5 @@
 ---
-title: 'Query Fan-Out: Why AI Turns One Keyword Into a Dozen Questions'
+title: "Query Fan-Out: Why AI Splits One Search Into Dozens"
 excerpt: 'AI search does not look up your keyword. It splits the question into a dozen sub-queries and assembles an answer. Here is how to stay visible across all of them.'
 date: 2026-08-06T09:00:00.000Z
 category: SEO Strategy

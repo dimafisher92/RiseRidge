@@ -1,5 +1,5 @@
 ---
-title: 'How to Check If ChatGPT Recommends Your Brand (A Free 15-Minute Audit)'
+title: "How to Check If ChatGPT Recommends Your Brand"
 excerpt: 'Most brands have never checked what AI actually says about them. Here are three prompts that reveal whether ChatGPT recommends you — and how to read the answers.'
 date: 2026-08-04T09:00:00.000Z
 category: AI & Search
