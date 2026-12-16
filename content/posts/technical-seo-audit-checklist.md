@@ -96,6 +96,8 @@ Structured data (schema markup, usually JSON-LD) labels what a page is about so 
 | SaaS or agency | Organization, WebSite, SoftwareApplication |
 | Pages with a real FAQ section | FAQPage |
 
+For software companies, schema is only part of the job: the marketing pages also need to render for crawlers and the app needs to stay out of the index. Our guide to [SEO for software companies](/blog/seo-for-startups/) covers those checks and the pages to build first.
+
 Rules to follow:
 
 - Mark up only what is visible on the page.

@@ -110,7 +110,8 @@ Month-to-month suits most small and mid-sized businesses, especially if:
 - you have not worked with this provider before and want to judge the work before committing;
 - your budget is reviewed monthly or quarterly;
 - your business may change (a new location, a new service line, a sale) and you want room to change the plan;
-- you have been locked into a long SEO contract before and want the provider to earn the renewal.
+- you have been locked into a long SEO contract before and want the provider to earn the renewal;
+- you run a startup or software company whose priorities may shift after the next funding round (our guide to [SEO for startups and software companies](/blog/seo-for-startups/) covers what to fund first).
 
 A fixed term can make sense when a provider offers a real discount for it, when the first months include heavy one-time work such as a site migration, or when you already know and trust the team. In that case, ask for a break clause: if agreed milestones are missed by a set date, you can leave without a penalty.
 

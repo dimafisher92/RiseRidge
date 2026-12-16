@@ -59,7 +59,7 @@ A project fits when the job has a clear start and finish. Choose one if:
 2. **You are redesigning or migrating the site.** Redirect maps, URL planning and launch checks are one-time work, and mistakes are expensive.
 3. **You have a developer or marketer who can implement.** If your own team will make the changes, paying for a plan and a handover can be enough.
 4. **You need a fixed set of pages.** For example, location pages for new branches or landing pages for a new service line.
-5. **Your budget is a one-time amount.** Grant funding, a launch budget or year-end spend fits a fixed fee better than a monthly line.
+5. **Your budget is a one-time amount.** Grant funding, a launch budget or year-end spend fits a fixed fee better than a monthly line. Early-stage software companies often start this way; our guide to [SEO for software companies and startups](/blog/seo-for-startups/) shows which pages to build first.
 
 In the same Ahrefs poll, the most common project price band was $2,501 to $5,000, chosen by 21.2% of providers. Treat that as a rough guide only. A 20-page local site and a 5,000-product store are very different audits.
 
