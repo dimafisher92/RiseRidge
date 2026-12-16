@@ -8,6 +8,26 @@ import { trackEvent } from '@/lib/track';
 const BOOKING_URL =
   'https://crm.iultelesalesmastery.com/widget/booking/h9zSv2nhRFUiNJZkzvrW';
 
+// UTM tags so the CRM records website bookings and the page they came from.
+// utm_content = page where the popup was opened, utm_term = session landing page.
+function bookingSrc(): string {
+  const params = new URLSearchParams({
+    utm_source: 'riseridge.io',
+    utm_medium: 'website',
+    utm_campaign: 'website-booking',
+  });
+  if (typeof window !== 'undefined') {
+    params.set('utm_content', window.location.pathname);
+    try {
+      const landing = sessionStorage.getItem('rr_landing');
+      if (landing) params.set('utm_term', landing);
+    } catch {
+      // sessionStorage can be blocked; the booking still works without it
+    }
+  }
+  return `${BOOKING_URL}?${params.toString()}`;
+}
+
 interface AuditPopupContextType {
   isOpen: boolean;
   open: () => void;
@@ -24,9 +44,11 @@ export function useAuditPopup() {
 
 export function AuditPopupProvider({ children }: { children: React.ReactNode }) {
   const [isOpen, setIsOpen] = useState(false);
+  const [src, setSrc] = useState(BOOKING_URL);
 
   const open = useCallback(() => {
     trackEvent('audit_popup_open');
+    setSrc(bookingSrc());
     setIsOpen(true);
   }, []);
   const close = useCallback(() => setIsOpen(false), []);
@@ -85,7 +107,7 @@ export function AuditPopupProvider({ children }: { children: React.ReactNode }) 
                 <X size={20} />
               </button>
               <iframe
-                src={BOOKING_URL}
+                src={src}
                 title="Book a free audit"
                 className="w-full h-[80vh] md:h-[700px]"
                 allow="camera; microphone"
