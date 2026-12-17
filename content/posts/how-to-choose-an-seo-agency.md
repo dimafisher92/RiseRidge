@@ -1,8 +1,8 @@
 ---
-title: "Choosing an SEO Agency: 12 Questions to Ask"
-excerpt: "Choosing an SEO agency for your business: 12 questions to ask before you sign, the answers to listen for, red flags to avoid and a scorecard for your shortlist."
+title: "Choosing an SEO Agency: 12 Questions and a Scorecard"
+excerpt: "Choosing an SEO agency for your business? Ask these 12 questions before you sign, spot 8 red flags and score your top 3 agencies on one weighted scorecard."
 date: 2026-11-16T11:00:00.000Z
-updated: 2026-12-02
+updated: 2026-12-17
 category: SEO Strategy
 keyword: choosing an seo agency
 author:
@@ -106,9 +106,9 @@ Any one of these is reason to walk away:
 | No questions about your business before the quote | The quote isn't based on your site or goals. |
 | Prices far below the market | Usually means automated work or no real work at all. |
 
-## How Do You Choose an SEO Agency for Your Type of Business?
+## How Do I Choose the Right SEO Agency for My Business?
 
-The 12 questions apply to everyone, but what counts as a good answer depends on how you sell. Weight the follow-ups below for your business model.
+Choose the agency that has already solved your kind of problem: ask for a case study from a business that sells the way you do, then check that its plan, reporting and contract fit your goal and budget. The 12 questions apply to everyone, but what counts as a good answer depends on how you sell. Weight the follow-ups below for your business model.
 
 **Local service businesses** (trades, clinics, law firms, auto repair). Ask how the agency handles Google Business Profile, reviews and city or service-area landing pages, and which numbers it reports from the profile: views, website clicks and phone calls. In one RiseRidge engagement, a mobile auto-glass shop in Charlotte, NC launched 6 local landing pages and its Google Business Profile drew 1,747 views, 82 website clicks and 71 phone calls in 90 days. Expect a local agency to talk in calls and bookings, not only rankings. Our guide to [local SEO for auto repair shops](/blog/local-seo-auto-repair-shops/) shows what that work looks like.
 
@@ -152,6 +152,10 @@ The first month tells you a lot. A good agency will:
 If you reach the end of month two with no shipped work and no clear plan, raise it. If it doesn't change, use the exit you negotiated.
 
 ## FAQ
+
+### How do I choose an SEO agency?
+
+Set your business goal and budget first, then shortlist three agencies and ask each the same questions: who does the work, what is delivered each month, how success is measured and what the contract lets you do if it isn't working. Score the answers on one scorecard and pick the agency with the most specific, written answers tied to leads or revenue.
 
 ### How many SEO agencies should I talk to before choosing one?
 
