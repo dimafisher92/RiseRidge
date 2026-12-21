@@ -157,7 +157,7 @@ Two examples from our own work, both Shopify brands and both anonymized.
 
 For a DTC travel-bag brand running two Shopify stores, one in English and one in Spanish, product rich-snippet impressions went from 866 to 34,257 after product data, structured markup and content were improved together. Schema was one part of that program, not the only change, so the number reflects the combined work.
 
-For a DTC accessories brand, the first 40 days included Product structured data on 175 pages, removal of outdated price markup and site-wide Organization markup. Weekly ChatGPT visits went from 16 to 807 the week after the first structured-data round went live. That is a correlation with the work, not proof that schema caused it. Both case studies are on our [case studies page](/case-studies/).
+For a DTC accessories brand, the first 40 days included Product structured data on 175 pages, removal of outdated price markup and site-wide Organization markup. Weekly ChatGPT visits went from 16 to 807 the week after the first structured-data round went live. That is a correlation with the work, not proof that schema caused it. Both case studies are on our [case studies page](/case-studies/). If you are comparing outside help, see [what to expect from a DTC SEO agency](/blog/dtc-seo-agency/).
 
 The honest takeaway: product schema rarely moves rankings on its own. It makes your listings richer, keeps your data consistent for Google and AI assistants, and removes errors that quietly cost you eligibility. That is why we fix it early in every e-commerce engagement.
 
