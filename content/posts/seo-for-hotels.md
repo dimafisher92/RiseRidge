@@ -1,5 +1,5 @@
 ---
-title: "SEO for Hotels and Resorts: How to Win Direct Bookings"
+title: "SEO for Hotels and Resorts: Win More Direct Bookings"
 excerpt: "SEO for hotels, step by step: set up your Google hotel profile, build room and local guide pages, add Hotel schema and earn reviews that win direct bookings."
 date: 2026-12-18T11:00:00.000Z
 category: Industry Insights
