@@ -1,7 +1,8 @@
 ---
-title: "Catering SEO: How Caterers Get Booked From Google"
-excerpt: "Catering SEO for owners: win the map pack, build a page for each event type and city you serve, earn reviews after every event and turn searches into quote requests."
+title: "Catering SEO: How SEO for Caterers Wins Bookings"
+excerpt: "Catering SEO explained for owners: what SEO for caterers includes, which pages and services matter, and how to turn event searches into quote requests."
 date: 2026-12-07T11:00:00.000Z
+updated: 2026-12-23T11:00:00.000Z
 category: Industry Insights
 keyword: catering seo
 author:
@@ -9,7 +10,9 @@ author:
 coverImage: /uploads/cateringseohero.svg
 ---
 
-Catering SEO is the work of making your catering company show up when people near you search for food for an event: "wedding catering [city]", "corporate lunch catering", "taco bar catering for 100". Caterers win those searches in two places, Google's map pack and the regular results below it, so the job is a complete Google Business Profile, a separate page for each event type and area you serve, and a steady flow of reviews from real events. The same signals shape which caterers AI assistants name when someone asks for a recommendation.
+Catering SEO is the work of getting your catering company found on Google when people nearby search for event food, such as "wedding catering [city]" or "corporate lunch catering". In practice, SEO for caterers comes down to three jobs: a complete Google Business Profile, a separate page for each event type and area you serve, and a steady flow of reviews from real events. Together they decide whether you appear in the map pack and in the regular results below it.
+
+It can move quickly when the basics were missing. For one catering service company we work with, local map visibility rose 76% and visits from Google Maps rose 37% in 90 days ([case studies](/case-studies/)).
 
 This guide is for owners and marketing leads at US catering companies: full-service event caterers, drop-off and corporate caterers, and restaurants with a serious catering line. If you run a restaurant first and cater second, start with our [restaurant SEO guide](/blog/restaurant-seo/) and come back here for the catering pages.
 
@@ -22,6 +25,30 @@ Catering SEO is local search optimization built around how event buyers search. 
 - **You usually travel to the customer.** Most caterers serve a region, not a dining room. That changes how you set up your Google profile and which location pages make sense.
 
 The demand is real and specific. Ahrefs estimates about 2.6K monthly US searches for "corporate catering" and about 700 for "how much does catering a wedding cost". Those are two different buyers who need two different pages.
+
+## What Do Catering SEO Services Include?
+
+Catering SEO services usually cover five areas: your Google Business Profile, service and location pages, technical fixes, reviews, and listings or links. You can do some of it yourself. This table shows where outside help tends to matter.
+
+| Service | What gets done | Can you do it in-house? |
+|---|---|---|
+| Google Business Profile | Category, services, service areas, event photos, regular updates | Yes, if someone keeps it current |
+| Service and area pages | Keyword research, one page per event type, HTML menus, titles and headings | Partly. You know the menus and venues; research and structure take SEO experience |
+| Technical SEO | Speed, mobile quote forms, indexing, structured data, broken pages | Usually needs a specialist or developer |
+| Reviews | A request process after each event, replies, tracking | Yes. Nobody else can ask your clients as naturally |
+| Listings and links | Venue vendor pages, directories, local press, consistent business details | Partly. Your venue contacts open doors an agency cannot |
+
+### How to compare SEO companies for a catering business
+
+If you are choosing an SEO company for your catering business, ask each one:
+
+1. Which event types and towns would you target first, and why?
+2. Will you write separate wedding, corporate and party pages, or one general page?
+3. Which numbers will you report? Quote requests, calls and map visits matter more than a list of rankings.
+4. Do I keep ownership of the website, the content and the Google profile?
+5. What is the contract length, and what happens if I leave?
+
+Our guides to [choosing an SEO agency](/blog/how-to-choose-an-seo-agency/) and [how much SEO costs](/blog/how-much-does-seo-cost/) go deeper on both decisions.
 
 ## How Does Google Decide Which Caterers Show Up?
 
@@ -141,9 +168,15 @@ You can test where you stand with our guide on [how to check if ChatGPT recommen
 
 ## What Results Can a Catering Company Expect?
 
-One of our clients is a catering service company. In 90 days its local map visibility rose 76%, visits from Google Maps rose 37%, and its site health score went from 61 to 92. The work was the same groundwork described above: technical fixes, a fully optimized Google Business Profile, consistent local listings and event-focused content. You can read the details on our [case studies](/case-studies/) page.
+One of our clients is a catering service company. Over 90 days:
 
-Every market is different, so treat this as an example, not a forecast. Wedding season, the number of caterers nearby and how established your reviews are all change the timeline.
+| Measure | Result |
+|---|---|
+| Local map visibility | +76% |
+| Visits from Google Maps | +37% |
+| Site health score | 61 → 92 |
+
+The details are on our [case studies](/case-studies/) page. Every market is different, so treat this as an example, not a forecast. Wedding season, the number of caterers nearby and how established your reviews are all change the timeline.
 
 ## Catering SEO Checklist
 
@@ -161,6 +194,14 @@ Every market is different, so treat this as an example, not a forecast. Wedding 
 If you want help with this, see our [local SEO services](/local-seo/).
 
 ## FAQ
+
+### How does SEO for catering companies work?
+
+SEO for catering companies matches your Google profile and website to the events people search for. You set the right profile category and service areas, build a page for each event type, collect reviews after each job and earn mentions from venues and planners. Google then has clear reasons to show you for searches like "corporate catering [city]".
+
+### Is SEO worth it for caterers?
+
+It usually is if you want bookings beyond referrals and one event is worth far more than a restaurant ticket. Compare the monthly cost with your average event profit: if one or two extra events cover it, the math works. If you are fully booked on referrals, keep your profile and reviews current and wait on the rest.
 
 ### How long does catering SEO take to work?
 
