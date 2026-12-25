@@ -65,7 +65,7 @@ For any business with a physical location or service area, the map pack is often
 | Auto-glass shop | 1,747 profile views, 82 website clicks and 71 phone calls in 90 days |
 | Multi-location retail (50+ locations) | #1-3 local pack rankings, 277% revenue growth |
 
-The work behind these numbers is not exotic: complete profiles, correct categories, consistent business details, and location pages with real local content. The auto-glass shop, for example, got 6 local landing pages, and 10 existing pages were rewritten. See our [Google Business Profile optimization guide](/blog/google-business-profile-optimization/) for the full list, and [auto repair shop SEO](/blog/local-seo-auto-repair-shops/) for a service-business example.
+The work behind these numbers is not exotic: complete profiles, correct categories, consistent business details, and location pages with real local content. The auto-glass shop, for example, got 6 local landing pages, and 10 existing pages were rewritten. See our [Google Business Profile optimization guide](/blog/google-business-profile-optimization/) for the full list, [SEO for auto glass shops](/blog/auto-glass-seo/) for the windshield version, and [auto repair shop SEO](/blog/local-seo-auto-repair-shops/) for a wider service-business example.
 
 ## Lesson 4: Commercial Pages Move First Once the Foundation Is Fixed
 

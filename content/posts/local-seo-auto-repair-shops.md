@@ -46,7 +46,7 @@ Pick the category that matches the work that brings in most of your revenue. "Au
 
 ### Set your address and service area honestly
 
-If customers come to you, show your address. If you are a mobile business that drives to customers, hide the address and set a service area of the cities or ZIP codes you actually cover. Mobile auto glass and mobile mechanics fall into this group. Listing a fake storefront or a virtual office to look closer to a city is a common reason profiles get suspended.
+If customers come to you, show your address. If you are a mobile business that drives to customers, hide the address and set a service area of the cities or ZIP codes you actually cover. Mobile mechanics and mobile glass shops fall into this group; our [auto glass SEO guide](/blog/auto-glass-seo/) covers the setup for windshield businesses. Listing a fake storefront or a virtual office to look closer to a city is a common reason profiles get suspended.
 
 ### Fill in services, hours and attributes
 
