@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="A house with a wrench, a service van and a phone showing a map result, representing a local search turning into a service call">
+  <rect width="1200" height="675" fill="#FBFAF7"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#A9874E"/>
+
+  <rect x="56" y="54" width="64" height="64" rx="8" fill="none" stroke="rgba(21,20,15,0.15)" stroke-width="2"/>
+  <text x="70" y="100" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700" fill="#1E3A2E">R<tspan fill="#A9874E" dx="-11">R</tspan></text>
+
+  <!-- House -->
+  <rect x="452" y="172" width="38" height="80" fill="#15140F"/>
+  <path d="M150 316 L350 156 L550 316 Z" fill="#1E3A2E"/>
+  <rect x="190" y="316" width="320" height="228" fill="#cfe0d4"/>
+  <rect x="222" y="350" width="80" height="72" rx="6" fill="#FBFAF7"/>
+  <path d="M262 350 V422 M222 386 H302" stroke="#1E3A2E" stroke-width="5"/>
+  <rect x="330" y="392" width="76" height="152" rx="6" fill="#1E3A2E"/>
+  <circle cx="390" cy="470" r="6" fill="#A9874E"/>
+  <!-- Wrench on roof -->
+  <g transform="translate(350 256) rotate(45)">
+    <rect x="-8" y="-20" width="16" height="66" rx="8" fill="#A9874E"/>
+    <circle cx="0" cy="-30" r="23" fill="#A9874E"/>
+    <rect x="-9" y="-58" width="18" height="30" fill="#1E3A2E"/>
+  </g>
+
+  <!-- Service van -->
+  <path d="M452 424 H640 V460 H690 L726 502 V548 H452 Z" fill="#A9874E"/>
+  <path d="M652 472 H684 L708 502 H652 Z" fill="#FBFAF7"/>
+  <rect x="478" y="452" width="130" height="12" rx="6" fill="#F4F0E8"/>
+  <rect x="478" y="476" width="90" height="12" rx="6" fill="#F4F0E8"/>
+  <g fill="#15140F"><circle cx="504" cy="548" r="26"/><circle cx="672" cy="548" r="26"/></g>
+  <g fill="#F4F0E8"><circle cx="504" cy="548" r="10"/><circle cx="672" cy="548" r="10"/></g>
+  <path d="M120 576 H770" stroke="#1E3A2E" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Dotted path to phone -->
+  <path d="M606 330 L816 330" stroke="#A9874E" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 16"/>
+
+  <!-- Phone with map result -->
+  <rect x="840" y="150" width="230" height="420" rx="28" fill="#1E3A2E"/>
+  <rect x="854" y="176" width="202" height="368" rx="12" fill="#F4F0E8"/>
+  <g stroke="#cfe0d4" stroke-width="8">
+    <path d="M854 236 L1056 268 M914 176 L896 372 M1008 176 L1024 372 M854 330 L1056 318"/>
+  </g>
+  <circle cx="955" cy="272" r="78" fill="#A9874E" opacity="0.2"/>
+  <path d="M955 336 C955 336 912 284 912 252 A43 43 0 0 1 998 252 C998 284 955 336 955 336 Z" fill="#A9874E"/>
+  <circle cx="955" cy="251" r="16" fill="#F4F0E8"/>
+  <rect x="854" y="372" width="202" height="172" rx="12" fill="#FBFAF7"/>
+  <rect x="874" y="394" width="130" height="14" rx="7" fill="#1E3A2E"/>
+  <rect x="874" y="420" width="96" height="10" rx="5" fill="#cfe0d4"/>
+  <rect x="874" y="456" width="162" height="52" rx="26" fill="#A9874E"/>
+  <text x="955" y="491" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-style="italic" fill="#FBFAF7">call</text>
+</svg>

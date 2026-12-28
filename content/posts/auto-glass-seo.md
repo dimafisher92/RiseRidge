@@ -11,7 +11,7 @@ coverImage: /uploads/autoglassseohero.svg
 
 Auto glass SEO is the work of getting your shop found on Google when a nearby driver needs a chip filled or a windshield replaced, and turning that search into a call. For most shops it comes down to four things: a Google Business Profile set up for the way you actually work (mobile, in-shop or both), a separate page for each glass service, clear answers about insurance, and a steady flow of genuine reviews. One mobile auto-glass shop we work with in Charlotte, NC got 71 phone calls and 82 website clicks from its Google profile in the first 90 days.
 
-This guide is for owners of windshield repair and auto glass businesses. If you run a general repair garage, our guide to [SEO for auto repair shops](/blog/local-seo-auto-repair-shops/) fits better.
+This guide is for owners of windshield repair and auto glass businesses. If you run a general repair garage, our guide to [SEO for auto repair shops](/blog/local-seo-auto-repair-shops/) fits better. For plumbing, HVAC, roofing and other trades, see [SEO for home services](/blog/seo-for-home-services/).
 
 ## What Makes Auto Glass SEO Different?
 
