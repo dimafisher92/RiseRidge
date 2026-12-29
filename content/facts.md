@@ -28,6 +28,8 @@ here. They are allowed in posts only with an inline link to the source.
 - Founded: 2020 (confirmed by owner, 2026-10-15)
 - Legal entity: RiseRidge is a registered trade name of Golden Stream Media LLC, a Florida limited liability company (owner, 2026-11-11)
 - Registered address (principal office): 1895 Tyler St, STE 404, Hollywood, FL 33020, USA (owner, 2026-11-11)
+- Phone (directory profiles: Clutch, GoodFirms, DesignRush, Agency Spotter, Trustpilot): +1 786-603-5778 (owner, 2026-12-29). Replaces +1 845-720-3669; never use the old number.
+- Hourly rate band (directory profiles): $100–$149/hr (owner, 2026-12-29). Replaces $25–$49/hr.
 
 ## Services
 
