@@ -3,6 +3,10 @@ import { getAllPosts } from '@/lib/blog';
 
 // next.config has trailingSlash: true, so every <loc> must end with "/"
 // (otherwise each sitemap URL 308-redirects).
+//
+// Static pages carry a fixed lastModified: the date the page's own content last
+// changed. Update it in the same PR as the content. Never use new Date() here:
+// it changes on every deploy, so crawlers learn to ignore it.
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://riseridge.io';
   const posts = getAllPosts();
@@ -24,49 +28,49 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: `${baseUrl}/`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-11-27'),
       changeFrequency: 'weekly',
       priority: 1.0,
     },
     {
       url: `${baseUrl}/features/`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-11-27'),
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
       url: `${baseUrl}/rank-on-ai/`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-11-27'),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/ai-seo-agency/`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-11-27'),
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
       url: `${baseUrl}/shopify-seo/`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-11-12'),
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
       url: `${baseUrl}/local-seo/`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-11-05'),
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
       url: `${baseUrl}/seo-checker/`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-11-24'),
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
       url: `${baseUrl}/case-studies/`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-11-27'),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
@@ -78,7 +82,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/about/`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-11-27'),
       changeFrequency: 'monthly',
       priority: 0.7,
     },
