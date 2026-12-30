@@ -14,7 +14,7 @@ Catering SEO is the work of getting your catering company found on Google when p
 
 It can move quickly when the basics were missing. For one catering service company we work with, local map visibility rose 76% and visits from Google Maps rose 37% in 90 days ([case studies](/case-studies/)).
 
-This guide is for owners and marketing leads at US catering companies: full-service event caterers, drop-off and corporate caterers, and restaurants with a serious catering line. If you run a restaurant first and cater second, start with our [restaurant SEO guide](/blog/restaurant-seo/) and come back here for the catering pages.
+This guide is for owners and marketing leads at US catering companies: full-service event caterers, drop-off and corporate caterers, and restaurants with a serious catering line. If you run a restaurant first and cater second, start with our [restaurant SEO guide](/blog/restaurant-seo/) and come back here for the catering pages. Hotels and resorts that cater weddings on site should also read our guide to [SEO for resorts and hotels](/blog/seo-for-hotels/).
 
 ## What Is Catering SEO?
 
