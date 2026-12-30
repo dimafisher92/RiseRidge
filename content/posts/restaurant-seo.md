@@ -94,7 +94,7 @@ Catering searches are high-value and less competitive than "restaurant near me".
 
 ### Target nearby landmarks
 
-Many diners search by place: "restaurants near the convention center". Mention the venues, hotels and attractions within walking distance on your location page, with honest walking times.
+Many diners search by place: "restaurants near the convention center". Mention the venues, hotels and attractions within walking distance on your location page, with honest walking times. If your restaurant is part of a hotel, our guide to [hotel search engine optimization](/blog/seo-for-hotels/) covers the rooms and direct-booking side.
 
 ### Technical basics
 

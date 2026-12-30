@@ -1,7 +1,8 @@
 ---
 title: "SEO for Hotels and Resorts: Win More Direct Bookings"
-excerpt: "SEO for hotels, step by step: set up your Google hotel profile, build room and local guide pages, add Hotel schema and earn reviews that win direct bookings."
+excerpt: "Hotel search engine optimization, step by step: Google hotel profile, room pages, booking engine setup, resort SEO, schema and reviews that win direct bookings."
 date: 2026-12-18T11:00:00.000Z
+updated: 2026-12-30T11:00:00.000Z
 category: Industry Insights
 keyword: seo for hotels
 author:
@@ -9,13 +10,13 @@ author:
 coverImage: /uploads/seoforhotelshero.svg
 ---
 
-SEO for hotels is the work of getting your own website and Google listing in front of travelers when they search for a place to stay, so more of them book with you directly instead of through an online travel agency (OTA). For an independent hotel or resort, that means four things: a complete Google hotel profile, a booking-ready page for every room type and reason to visit, structured data that describes the property, and a steady flow of guest reviews. The same signals shape which properties AI assistants name when someone asks for "the best small resort near the beach".
+SEO for hotels, also called hotel search engine optimization, is the work of getting your own website and Google listing in front of travelers when they search for a place to stay, so more of them book with you directly instead of through an online travel agency (OTA). For an independent hotel or resort, that means four things: a complete Google hotel profile, a booking-ready page for every room type and reason to visit, structured data that describes the property, and a steady flow of guest reviews. The same signals shape which properties AI assistants name when someone asks for "the best small resort near the beach".
 
 This guide is for owners, general managers and marketing leads at independent US hotels, boutique properties, inns and resorts. If you also run a restaurant or host events, our [restaurant SEO guide](/blog/restaurant-seo/) and [catering SEO guide](/blog/catering-seo/) cover those parts of the business.
 
-## What Is Hotel SEO and Why Does It Matter?
+## What Is Hotel Search Engine Optimization?
 
-Hotel SEO is search optimization built around how travelers choose where to stay. It differs from SEO for most local businesses in three ways:
+Hotel search engine optimization (hotel SEO) is the work of making a property easy to find, compare and book from search results. It is built around how travelers choose where to stay. It differs from SEO for most local businesses in three ways:
 
 - **You compete with your own distribution partners.** On "hotels in [town]" searches, OTAs and big travel sites hold most of the top results. You are often ranking against listings for your own property.
 - **Every booking that goes through an OTA costs you a commission.** [Cloudbeds' guide to OTA commissions](https://www.cloudbeds.com/online-travel-agencies/commissions/) puts the average commission rate at 15% to 30% or more per booking, up from around 10% a decade ago. A direct booking from search avoids that fee.
@@ -34,6 +35,24 @@ A traveler meets your hotel in three places on Google. Each one needs different 
 | AI answers (AI Overviews, ChatGPT, Perplexity) | A short list of properties with reasons | Clear facts on your site, reviews, mentions in travel guides and lists |
 
 Most independent hotels can win the first two for searches with a specific place or trip type in them. Broad terms like "hotels in Miami" are much harder, because they are dominated by sites with far more authority. Spend your effort where a page of yours can actually be the best answer.
+
+## How Does Hotel Website SEO Lead to Direct Bookings?
+
+Hotel website SEO leads to direct bookings when three things line up: a page on your own site matches the traveler's search, that page answers the questions they would otherwise check on an OTA, and the booking button opens the right room and dates. Miss any one of them and the guest often finishes the booking somewhere else.
+
+The gap is worth closing. In [Cloudbeds' 2026 report on independent hotels](https://www.cloudbeds.com/articles/2026-hotels-report-reveal/), based on 90 million bookings in 180 countries, OTAs took 63.4% of independent hotel bookings. The same report puts OTA cancellation rates at 21.8%, against 10.6% for direct bookings.
+
+Work through your site in the order a guest meets it:
+
+| Step | What the guest asks | What your site needs |
+|---|---|---|
+| Search | "Is there a hotel like this in that area?" | A page whose title and H1 name the place and the room or trip type |
+| Compare | "Is it right for us?" | Photos, bed setup, amenities, policies and distances as text on that page |
+| Check the price | "Is it better to book here?" | A plain statement of what direct guests get, next to the button |
+| Book | "Can I finish this on my phone?" | A link that opens the booking engine with the room already chosen |
+| Return | "Where did we stay last time?" | Your own site ranking first for your hotel's name |
+
+Start with the last row. Search your hotel's name and see whether your site appears above the OTAs. Those travelers have already picked you, so they are the easiest direct bookings to win back.
 
 ## How Do You Set Up Google Business Profile for a Hotel?
 
@@ -80,12 +99,42 @@ A few rules make these pages work:
 ### Technical problems that cost hotels bookings
 
 - Huge image galleries that make room pages slow on phones.
-- A booking engine on a separate domain with no clear link back, or one that breaks on mobile.
-- Room pages that exist only inside the booking widget, with no crawlable URL.
-- Several URLs for the same room from filters, dates or tracking parameters, with no canonical tag.
+- Several URLs for the same room from filters or tracking parameters, with no canonical tag.
 - Old pages for past packages and events that now return errors.
+- Room and offer pages that no menu or other page links to.
 
 Our [technical SEO audit checklist](/blog/technical-seo-audit-checklist/) explains how to find each of these. The free [SEO checker](/seo-checker/) gives you a quick first scan.
+
+## How Do You Optimize a Hotel Booking Engine for Search?
+
+Treat the booking engine as the checkout, not as the page you want to rank. Its job is to show dates and prices and take the reservation. The pages that rank should live on your main website and link into it.
+
+Hotel booking engine optimization comes down to six checks:
+
+1. **Every room has its own page on your site.** If a room is described only inside the booking widget, search engines may have nothing to index.
+2. **Each page has a real URL.** Some widgets switch rooms with a `#` in the address. [Google's URL guidelines](https://developers.google.com/search/docs/crawling-indexing/url-structure) say not to use fragments to change page content, because Google Search generally doesn't support them.
+3. **The calendar does not create endless pages.** The same guidelines advise adding `nofollow` to links that lead to dynamically created future calendar pages.
+4. **The button carries the room across.** A guest who clicks "Book" on the king suite page should land on the king suite, not on an empty search form.
+5. **The way back is clear.** If the engine runs on another domain, keep your logo, phone number and a link to your site on every step.
+6. **Bookings are tracked across both sites.** Ask your provider how a completed booking is reported in your analytics. Without that, you cannot tell which pages earn reservations.
+
+Ask your provider about points 2, 3 and 6 before you sign or renew, since those are usually in their control and not yours.
+
+## What Is Different About SEO for Resorts?
+
+SEO for resorts uses the same groundwork as hotel SEO, but the search is about the trip as much as the room. Guests compare a beach, a spa, a kids' program or a golf course before they compare room types. A resort therefore needs more pages built around experiences, and each one has to stand on its own.
+
+| Resort page | Targets searches like | What to put on it |
+|---|---|---|
+| Setting | "beachfront resort in [area]" | How far the rooms are from the beach, what is private or shared, seasonal conditions |
+| Guest type | "family resort [region]", "adults-only resort [region]" | Age rules, kids' club hours, room setups, quiet areas |
+| Activities | "resort with golf [region]", "spa resort near [city]" | What is on site, what costs extra, whether non-guests can book |
+| Rates and fees | "[resort name] resort fee", "all-inclusive resort [area]" | What the rate covers, every mandatory fee, parking |
+| Weddings and groups | "beach wedding resort [area]" | Capacity, room blocks, sample layouts, how to request a quote |
+
+Name the setting the way guests do. If the property is on the beach, say "beachfront" in the title, the H1 and the first paragraph. If it is a short walk away, say that instead, because reviews will correct you.
+
+This kind of site has room to grow. One of our clients is a beachfront resort. In 90 days its organic visitors grew 14.9x, its search impressions grew 8.8x, and its site health score went from 50 to 94. You can read more on our [case studies](/case-studies/) page.
 
 ## What Structured Data Should a Hotel Use?
 
@@ -97,7 +146,7 @@ Structured data tells search engines exactly what your property is. [Google's lo
 - `numberOfRooms`
 - `starRating`, for an official rating from a rating body, with the organization named as the author
 
-Use `Resort` or `BedAndBreakfast` instead of `Hotel` if that describes you better. Add `name`, `address`, `telephone`, `url` and `geo`, and keep every value identical to the page text and your Business Profile.
+Use [`Resort`](https://schema.org/Resort) or `BedAndBreakfast` instead of `Hotel` if that describes you better. Add `name`, `address`, `telephone`, `url` and `geo`, and keep every value identical to the page text and your Business Profile.
 
 Do not add review or star-rating markup that summarizes your own guest reviews on your own site. [Google's review snippet guidelines](https://developers.google.com/search/docs/appearance/structured-data/review-snippet) make LocalBusiness pages ineligible for star snippets when the business controls the reviews about itself, so it adds risk without benefit.
 
@@ -141,9 +190,9 @@ You can test where you stand with our guide on [how to check if ChatGPT recommen
 
 ## What Results Can a Hotel or Resort Expect?
 
-One of our clients is a beachfront resort. In 90 days its organic visitors grew 14.9x, its search impressions grew 8.8x, and its site health score went from 50 to 94. The work started with the groundwork in this guide: fixing technical issues, building out pages Google could index, and setting up proper tracking. You can read more on our [case studies](/case-studies/) page.
+Treat the beachfront resort above as an example, not a forecast. Seasonality, local competition, the state of your site and how established your reviews are all change the timeline.
 
-Every market is different, so treat this as an example, not a forecast. Seasonality, local competition and how established your reviews are all change the timeline.
+Judge progress on numbers tied to revenue: direct bookings from organic search, clicks on free booking links, and calls or direction requests from your Business Profile. Compare each month with the same month last year, because a hotel's demand moves with the season.
 
 ## Hotel SEO Checklist
 
@@ -152,6 +201,7 @@ Every market is different, so treat this as an example, not a forecast. Seasonal
 | Once | Claim and verify your Business Profile and complete every hotel detail and amenity |
 | Once | Ask your booking engine to connect free booking links |
 | Once | Build one page per room type, plus location, FAQ and trip-type pages |
+| Once | Check that every "Book" button opens the right room in the booking engine, on a phone |
 | Once | Add Hotel (or Resort) structured data that matches the page text |
 | After every stay | Ask the guest for a review |
 | Every week | Reply to all new reviews |
@@ -173,6 +223,14 @@ Rarely on broad searches like "hotels in [city]". You can often win more specifi
 ### Do hotels need a separate page for each room type?
 
 Yes. Travelers search for specific features like a balcony, two queen beds or an accessible room. A separate page with the details as text can rank for those searches and answer questions before the guest books.
+
+### Does a hotel booking engine help or hurt SEO?
+
+It does little for rankings on its own. It hurts when it replaces your room pages, so that descriptions exist only inside the widget. Keep the content on your main site, link each page to the matching room in the engine, and track completed bookings.
+
+### Is SEO for resorts different from SEO for hotels?
+
+The groundwork is the same: Business Profile, room pages, structured data and reviews. Resorts also need pages for the setting, activities, guest types and fees, because guests choose a resort for the whole stay and not only the room.
 
 ### What schema should a hotel website use?
 
