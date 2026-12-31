@@ -65,7 +65,7 @@ If you have a staffed shop and also send out vans, show the address and add a se
 - Post real photos of your van, your technicians and finished jobs.
 - Use your real business name. Adding "Best Windshield Replacement Dallas" to it goes against Google's guidelines.
 
-Our [Google Business Profile optimization guide](/blog/google-business-profile-optimization/) covers the remaining fields one by one.
+Our guide to [auditing and optimizing your Google Business Profile](/blog/google-business-profile-optimization/) covers the remaining fields one by one.
 
 ## What Pages Should an Auto Glass Website Have?
 
