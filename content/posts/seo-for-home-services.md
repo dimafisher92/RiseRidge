@@ -78,7 +78,7 @@ Google's guidelines ask for categories that are [as specific as possible but rep
 - Add photos of your trucks, crews and finished jobs. Leave out stock photos.
 - Use your real business name, without extra cities or keywords.
 
-Our [Google Business Profile optimization guide](/blog/google-business-profile-optimization/) goes through the remaining fields.
+To check a profile that is already live, use the [Google Business Profile audit table](/blog/google-business-profile-optimization/) in our optimization guide.
 
 ## What Pages Does a Home Service Website Need?
 
