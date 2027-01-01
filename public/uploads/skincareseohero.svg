@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="A skincare dropper bottle, pump bottle and cream jar beside a search box with three matching results">
+  <rect width="1200" height="675" fill="#FBFAF7"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#A9874E"/>
+
+  <rect x="56" y="54" width="64" height="64" rx="8" fill="none" stroke="rgba(21,20,15,0.15)" stroke-width="2"/>
+  <text x="70" y="100" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700" fill="#1E3A2E">R<tspan fill="#A9874E" dx="-11">R</tspan></text>
+
+  <!-- Shelf -->
+  <rect x="130" y="530" width="450" height="12" rx="6" fill="#A9874E"/>
+  <!-- Dropper bottle -->
+  <rect x="196" y="206" width="28" height="56" rx="14" fill="#A9874E"/>
+  <rect x="184" y="258" width="52" height="36" rx="4" fill="#15140F"/>
+  <path d="M184 294 H236 V312 Q270 322 270 356 V514 Q270 530 254 530 H166 Q150 530 150 514 V356 Q150 322 184 312 Z" fill="#1E3A2E"/>
+  <rect x="166" y="386" width="88" height="94" rx="6" fill="#F4F0E8"/>
+  <path d="M210 402 C226 424 232 434 232 444 A22 22 0 0 1 188 444 C188 434 194 424 210 402 Z" fill="#A9874E"/>
+  <!-- Pump bottle -->
+  <path d="M352 250 V226 H312 V212 H376 V250 Z" fill="#15140F"/>
+  <rect x="336" y="250" width="56" height="30" rx="4" fill="#A9874E"/>
+  <rect x="304" y="280" width="120" height="250" rx="16" fill="#cfe0d4" stroke="#1E3A2E" stroke-width="3"/>
+  <rect x="328" y="356" width="72" height="10" rx="5" fill="#1E3A2E"/>
+  <rect x="328" y="380" width="72" height="8" rx="4" fill="#A9874E"/>
+  <rect x="328" y="400" width="48" height="8" rx="4" fill="#A9874E"/>
+  <!-- Jar -->
+  <rect x="452" y="424" width="116" height="34" rx="8" fill="#1E3A2E"/>
+  <rect x="458" y="458" width="104" height="72" rx="14" fill="#F4F0E8" stroke="#1E3A2E" stroke-width="3"/>
+  <rect x="482" y="488" width="56" height="10" rx="5" fill="#A9874E"/>
+
+  <!-- Search box -->
+  <rect x="660" y="170" width="430" height="68" rx="34" fill="#FFFFFF" stroke="#1E3A2E" stroke-width="3"/>
+  <circle cx="700" cy="202" r="12" fill="none" stroke="#A9874E" stroke-width="5"/>
+  <line x1="709" y1="211" x2="720" y2="222" stroke="#A9874E" stroke-width="5" stroke-linecap="round"/>
+  <text x="742" y="212" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic" fill="#1E3A2E">serum for dry skin</text>
+
+  <!-- Results -->
+  <rect x="660" y="268" width="430" height="88" rx="14" fill="#1E3A2E"/>
+  <circle cx="710" cy="312" r="22" fill="#A9874E"/>
+  <path d="M700 312 L708 320 L722 304" fill="none" stroke="#F4F0E8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="752" y="292" width="250" height="14" rx="7" fill="#F4F0E8"/>
+  <rect x="752" y="320" width="170" height="10" rx="5" fill="#cfe0d4"/>
+  <g fill="#F4F0E8" stroke="rgba(21,20,15,0.15)" stroke-width="2">
+    <rect x="660" y="372" width="430" height="76" rx="14"/>
+    <rect x="660" y="464" width="430" height="76" rx="14"/>
+  </g>
+  <g fill="#cfe0d4">
+    <circle cx="710" cy="410" r="20"/>
+    <circle cx="710" cy="502" r="20"/>
+    <rect x="752" y="394" width="220" height="12" rx="6"/>
+    <rect x="752" y="418" width="150" height="9" rx="4"/>
+    <rect x="752" y="486" width="220" height="12" rx="6"/>
+    <rect x="752" y="510" width="150" height="9" rx="4"/>
+  </g>
+</svg>

@@ -19,7 +19,7 @@ A **DTC SEO agency** plans and ships the changes that help your store's pages sh
 
 ### 1. Product and collection pages first
 
-Shoppers who search "leather travel wallet" or "carry-on backpack for business trips" are close to buying. The pages that should rank for those searches are your collection and product pages, not blog posts. A DTC-focused agency starts by mapping buying-intent searches to those pages, then rewrites titles, meta descriptions, headings and on-page copy so each page clearly matches one group of searches. On Shopify that also means fixing duplicate product URLs created by collection paths; our guide to [Shopify duplicate product URLs](/blog/shopify-duplicate-product-urls/) explains the problem.
+Shoppers who search "leather travel wallet" or "carry-on backpack for business trips" are close to buying. The pages that should rank for those searches are your collection and product pages, not blog posts. Beauty is a good example: our [skincare SEO guide](/blog/skincare-seo/) shows how to build collections around skin type, concern and ingredient. A DTC-focused agency starts by mapping buying-intent searches to those pages, then rewrites titles, meta descriptions, headings and on-page copy so each page clearly matches one group of searches. On Shopify that also means fixing duplicate product URLs created by collection paths; our guide to [Shopify duplicate product URLs](/blog/shopify-duplicate-product-urls/) explains the problem.
 
 ### 2. Product structured data
 
