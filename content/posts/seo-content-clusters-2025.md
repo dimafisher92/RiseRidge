@@ -94,7 +94,7 @@ A note on FAQ markup: Google [narrowed FAQ rich results in 2023](https://develop
 
 ## Step 4: Write Cluster Pages That Answer One Question Well
 
-Each cluster page targets one subtopic. Continuing the skincare example:
+Each cluster page targets one subtopic. Continuing the skincare example (our [skincare SEO guide](/blog/skincare-seo/) covers that niche in full):
 
 * "Best Moisturizer for Dry Skin" (commercial)
 * "How to Build a Morning Skincare Routine" (how-to)

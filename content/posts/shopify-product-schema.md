@@ -126,7 +126,7 @@ Add `shippingDetails` and `hasMerchantReturnPolicy` to product markup, or use th
 
 ### Step 5: Handle reviews carefully
 
-If you use a reviews app, let it add `aggregateRating` and `review` only for reviews that are shown on the product page and collected from real customers. Do not hard-code ratings, and do not mark up reviews that live somewhere else. Misleading markup can lead to a manual action, which removes rich results across the site.
+If you use a reviews app, let it add `aggregateRating` and `review` only for reviews that are shown on the product page and collected from real customers. Do not hard-code ratings, and do not mark up reviews that live somewhere else. Misleading markup can lead to a manual action, which removes rich results across the site. Beauty stores have extra claims and review rules to watch, covered in our guide to [SEO for skincare brands](/blog/skincare-seo/).
 
 ### Step 6: Validate, then monitor
 
